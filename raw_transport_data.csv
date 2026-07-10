@@ -1,0 +1,636 @@
+Trip_ID,Route_ID,Route_Name,Bus_Number,Bus_Type,Date,Day_Type,Departure_Time,Arrival_Time,Delay_Minutes,Passenger_Count,Bus_Capacity,Ticket_Revenue_PKR,Fuel_Consumption_Litres,Driver_ID,Weather_Condition,Trip_Status
+T00102,R04,Township - Cantt Station,BUS-1050,Standard,2026-03-31,Weekday,07:43,08:42,11.0,54.0,60,2410.0,20.6,DRV103,Rain,Completed
+T00578,R06,DHA Phase 5 - Liberty Chowk,BUS-1035,Standard,2026-06-01,Weekday,10:17,11:05,11.0,33.0,60,1485.0,9.8,DRV103,Clear,Completed
+T00410,R10,Iqbal Town - Shalimar Link,BUS-1032,Standard,2026-05-27,Weekday,08:35,09:38,3.0,54.0,60,2480.0,10.5,DRV130,Clear,Completed
+T00500,R11,Valencia Town - Fortress Stadium,BUS-1036,Mini,2026-03-21,Weekend,08:45,09:16,3.0,18.0,30,680.0,12.3,DRV128,Rain,Completed
+T00225,R12,Samanabad - Badami Bagh,BUS-1041,Electric,2026-03-07,Weekend,08:04,08:50,0.0,20.0,55,880.0,0.0,DRV125,Clear,Completed
+T00341,R04,Township - Cantt Station,BUS-1048,Standard,2026-03-17,Weekday,06:32,07:13,6.0,,60,585.0,13.1,DRV102,Clear,Completed
+T00483,R02,Model Town - Railway Station,BUS-1050,Standard,2026-05-04,Weekday,15:45,16:13,2.0,36.0,60,1620.0,20.9,DRV131,Heatwave,Completed
+T00042,R05,Wapda Town - Data Darbar,BUS-1005,Articulated,2026-05-21,Weekday,07:48,08:38,10.0,60.0,90,2700.0,16.1,DRV101,Cloudy,Completed
+T00048,R04,Township - Cantt Station,BUS-1049,Standard,2026-03-20,Weekday,07:26,08:13,1.0,31.0,60,1375.0,14.5,DRV126,Cloudy,Completed
+T00554,R05,Wapda Town - Data Darbar,BUS-1032,Standard,2026-05-24,Weekend,16:59,17:50,9.0,22.0,60,1040.0,17.7,DRV120,Fog,Completed
+T00604,R05,Wapda Town - Data Darbar,BUS-1060,Standard,2026-06-02,Weekday,12:57,13:50,2.0,18.0,60,790.0,16.4,DRV119,Heatwave,Completed
+T00522,R06,DHA Phase 5 - Liberty Chowk,BUS-1022,Articulated,2026-03-07,Weekend,14:43,15:19,8.0,24.0,90,1080.0,18.4,DRV125,Clear,Completed
+T00293,R07,Gulberg - Thokar Niaz Baig,BUS-1061,Standard,2026-06-22,Weekday,09:51,10:56,6.0,47.0,60,2115.0,21.9,DRV122,Rain,Completed
+T00070,R09,Green Town - Mall Road,BUS-1009,Standard,2026-03-01,Weekend,17:30,18:20,7.0,20.0,60,900.0,11.2,DRV129,Clear,Completed
+T00611,R05,Wapda Town - Data Darbar,BUS-1023,Standard,2026-05-21,Weekday,10:18,11:01,0.0,26.0,60,1150.0,16.9,DRV112,Fog,Completed
+T00234,R06,DHA Phase 5 - Liberty Chowk,BUS-1003,Standard,2026-06-13,Weekend,10:59,12:09,9.0,23.0,60,1035.0,16.3,DRV135,Rain,Completed
+T00534,R06,DHA Phase 5 - Liberty Chowk,BUS-1048,Standard,2026-04-06,Weekday,08:44,09:46,0.0,55.0,60,2525.0,16.8,DRV125,Rain,Completed
+T00024,R01,Askari Town - City Centre,BUS-1031,Electric,2026-03-11,Weekday,07:04,08:15,3.0,49.0,55,2205.0,,DRV136,Rain,Completed
+T00552,R04,Township - Cantt Station,BUS-1015,Mini,2026-04-02,Weekday,06:05,06:46,13.0,11.0,30,365.0,17.2,DRV138,Clear,Completed
+T00014,R05,Wapda Town - Data Darbar,BUS-1016,Standard,2026-03-31,Weekday,20:05,21:01,0.0,27.0,60,1215.0,21.7,DRV108,Fog,Completed
+T00476,R11,Valencia Town - Fortress Stadium,BUS-1039,Electric,2026-03-12,Weekday,12:23,13:11,1.0,24.0,55,1080.0,0.0,DRV101,Clear,Completed
+T00067,R01,Askari Town - City Centre,BUS-1019,Standard,2026-06-19,Weekday,18:25,19:21,0.0,49.0,60,,16.1,DRV109,Clear,Completed
+T00133,R06,DHA Phase 5 - Liberty Chowk,BUS-1016,Standard,2026-05-23,Weekend,11:38,12:49,1.0,5.0,60,225.0,12.3,DRV121,Cloudy,Completed
+T00330,R04,Township - Cantt Station,BUS-1063,Standard,2026-06-06,Weekend,07:54,09:00,3.0,30.0,60,1400.0,17.2,DRV101,Clear,Completed
+T00318,R10,Iqbal Town - Shalimar Link,BUS-1060,Mini,2026-06-09,Weekday,15:22,16:13,0.0,4.0,30,140.0,13.4,DRV138,Clear,Completed
+T00464,R11,Valencia Town - Fortress Stadium,BUS-1068,Standard,2026-05-25,Weekday,07:50,08:26,0.0,48.0,60,2140.0,13.6,DRV110,Clear,Completed
+T00274,R08,Shahdara - Ferozepur Road,BUS-1015,Electric,2026-05-06,Weekday,18:16,18:56,5.0,39.0,55,1755.0,0.0,DRV117,Clear,Completed
+T00401,R03,Johar Town - Anarkali,BUS-1002,Articulated,2026-03-06,Weekday,08:10,09:01,10.0,60.0,90,2700.0,20.2,DRV136,Fog,Completed
+T00348,R05,Wapda Town - Data Darbar,BUS-1042,Standard,2026-05-26,Weekday,17:06,17:38,5.0,42.0,60,1890.0,19.9,DRV110,Clear,Completed
+T00268,R05,Wapda Town - Data Darbar,BUS-1067,Articulated,2026-06-09,Weekday,20:31,21:22,2.0,36.0,90,1620.0,16.4,DRV104,Fog,Completed
+T00215,R03,Johar Town - Anarkali,BUS-1004,Mini,2026-04-15,Weekday,17:31,18:15,8.0,14.0,30,470.0,21.9,DRV133,Clear,Completed
+T00208,R07,Gulberg - Thokar Niaz Baig,BUS-1068,Articulated,2026-03-18,Weekday,09:21,10:31,4.0,57.0,90,2565.0,25.9,DRV105,Clear,Completed
+T00120,R07,Gulberg - Thokar Niaz Baig,BUS-1055,Electric,2026-03-08,Weekend,09:13,09:46,0.0,35.0,55,1575.0,0.0,DRV131,Clear,Completed
+T00510,R06,DHA Phase 5 - Liberty Chowk,BUS-1064,Standard,2026-06-12,Weekday,05:12,06:22,1.0,27.0,60,1215.0,11.6,DRV119,Cloudy,Completed
+T00060,R08,Shahdara - Ferozepur Road,BUS-1043,Articulated,2026-05-25,Weekday,06:54,07:47,8.0,46.0,90,2070.0,19.8,DRV116,CLEAR  ,Completed
+T00335,R09,Green Town - Mall Road,BUS-1058,Standard,2026-05-27,Weekday,09:03,09:37,,54.0,60,2430.0,21.9,DRV136,Clear,Completed
+T00112,R02,Model Town - Railway Station,BUS-1071,Standard,2026-03-11,Weekday,07:47,08:41,6.0,30.0,60,1350.0,15.8,DRV135,Clear,Completed
+T00435,R02,Model Town - Railway Station,BUS-1046,Standard,2026-03-30,Weekday,16:45,17:33,,63.0,60,2815.0,17.0,DRV128,Clear,Completed
+T00565,R12,Samanabad - Badami Bagh,BUS-1006,Standard,2026-05-23,Weekend,19:39,20:08,2.0,19.0,60,855.0,17.8,DRV111,Clear,Completed
+T00353,R04,Township - Cantt Station,BUS-1061,Electric,2026-05-25,Weekday,15:44,16:53,0.0,26.0,55,1150.0,0.0,DRV115,Fog,Completed
+T00371,R11,Valencia Town - Fortress Stadium,BUS-1057,Mini,2026-05-22,Weekday,16:47,17:50,0.0,16.0,30,560.0,18.9,DRV118,Clear,Completed
+T00497,R03,Johar Town - Anarkali,BUS-1058,Mini,2026-06-23,Weekday,08:26,09:12,1.0,95.0,30,715.0,8.3,DRV112,Cloudy,Completed
+T00430,R01,Askari Town - City Centre,BUS-1032,Standard,2026-05-03,Weekend,19:40,20:38,0.0,22.0,60,970.0,18.1,DRV119,Clear,Completed
+T00166,R05,Wapda Town - Data Darbar,BUS-1031,Articulated,2026-06-07,Weekend,16:01,16:59,2.0,35.0,90,1555.0,17.1,DRV130,Cloudy,Completed
+T00372,R03,Johar Town - Anarkali,BUS-1016,Electric,2026-03-10,Weekday,08:32,09:04,0.0,41.0,55,1895.0,0.0,DRV116,Clear,Completed
+T00035,R08,Shahdara - Ferozepur Road,BUS-1035,Standard,2026-06-14,Weekend,08:01,09:15,7.0,25.0,60,1125.0,13.6,DRV104,Rain,Completed
+T00201,R12,Samanabad - Badami Bagh,BUS-1031,Electric,2026-06-15,Weekday,06:19,07:13,0.0,17.0,55,745.0,0.0,DRV114,Clear,Completed
+T00182,R09,Green Town - Mall Road,BUS-1036,Standard,2026-04-08,Weekday,17:44,18:59,5.0,48.0,60,2210.0,12.4,DRV117,Rain,Completed
+T00364,R05,Wapda Town - Data Darbar,BUS-1070,Standard,2026-04-13,Weekday,13:08,13:50,9.0,27.0,60,1195.0,17.8,DRV119,Heatwave,Completed
+T00505,R09,Green Town - Mall Road,BUS-1054,Standard,2026-04-28,Weekday,10:02,10:40,8.0,,60,855.0,12.5,DRV104,Cloudy,Completed
+T00590,R12,Samanabad - Badami Bagh,BUS-1010,Articulated,2026-06-14,Weekend,09:39,10:27,0.0,32.0,90,1440.0,15.6,DRV105,Clear,Completed
+T00160,R03,Johar Town - Anarkali,BUS-1039,Standard,2026-05-03,Weekend,15:23,16:21,4.0,15.0,60,655.0,9.8,DRV104,CLEAR  ,Completed
+T00420,R02,Model Town - Railway Station,BUS-1066,Standard,2026-04-18,Weekend,22:43,23:59,7.0,14.0,60,630.0,19.2,DRV122,Cloudy,Completed
+T00089,R06,DHA Phase 5 - Liberty Chowk,BUS-1079,Standard,2026-03-19,Weekday,12:43,13:22,3.0,37.0,60,1665.0,10.5,DRV124,Clear,Completed
+T00108,R08,Shahdara - Ferozepur Road,BUS-1010,Articulated,2026-03-04,Weekday,14:25,15:18,1.0,46.0,90,2070.0,19.9,DRV104,Clear,Completed
+T00202,R08,Shahdara - Ferozepur Road,BUS-1030,Standard,2026-04-05,Weekend,18:48,19:23,3.0,31.0,60,1395.0,19.3,DRV101,Clear,Completed
+T00527,R02,Model Town - Railway Station,BUS-1030,Standard,2026-05-31,Weekend,10:41,11:18,8.0,19.0,60,855.0,15.5,DRV126,Rain,Completed
+T00602,R09,Green Town - Mall Road,BUS-1047,Standard,2026-05-02,Weekend,16:03,17:13,3.0,36.0,60,1620.0,13.6,DRV127,Clear,Completed
+T00503,R05,Wapda Town - Data Darbar,BUS-1073,Articulated,2026-05-11,Weekday,08:11,08:54,9.0,72.0,90,3240.0,22.1,DRV102,RAIN  ,Completed
+T00001,R11,Valencia Town - Fortress Stadium,BUS-1011,Standard,2026-06-03,Weekday,08:47,09:23,5.0,43.0,60,1915.0,9.2,DRV101,Clear,Completed
+T00427,R07,Gulberg - Thokar Niaz Baig,BUS-1043,Articulated,2026-04-11,Weekend,18:11,19:11,0.0,63.0,90,2835.0,16.3,DRV139,Clear,Completed
+T00407,R06,DHA Phase 5 - Liberty Chowk,BUS-1010,Articulated,2026-06-03,Weekday,18:36,19:20,13.0,70.0,90,3200.0,14.9,DRV114,Fog,Completed
+T00507,R01,Askari Town - City Centre,BUS-1073,Standard,2026-06-02,Weekday,15:05,16:17,17.0,17.0,60,815.0,16.5,DRV133,Heatwave,Completed
+T00374,R11,Valencia Town - Fortress Stadium,BUS-1008,Standard,2026-06-10,Weekday,10:50,12:03,3.0,17.0,60,765.0,15.4,DRV133,Cloudy,Completed
+T00377,R04,Township - Cantt Station,BUS-1066,Electric,2026-05-27,Weekday,11:50,12:23,1.0,30.0,55,1400.0,0.0,DRV101,Fog,Completed
+T00278,R06,DHA Phase 5 - Liberty Chowk,BUS-1022,Standard,2026-06-26,Weekday,09:04,10:09,4.0,41.0,60,1845.0,9.7,DRV103,Cloudy,Completed
+T00555,R03,Johar Town - Anarkali,BUS-1008,Mini,2026-04-05,Weekend,11:21,11:51,2.0,17.0,30,595.0,21.4,DRV128,Rain,Completed
+T00093,R01,Askari Town - City Centre,BUS-1077,Articulated,2026-05-27,Weekday,21:58,23:05,4.0,45.0,90,2075.0,24.7,DRV114,Rain,Completed
+T00269,R01,Askari Town - City Centre,BUS-1009,Electric,2026-06-28,Weekend,11:53,12:54,0.0,12.0,55,590.0,0.0,DRV130,Clear,Completed
+T00428,R06,DHA Phase 5 - Liberty Chowk,BUS-1073,Standard,2026-04-24,Weekday,17:23,18:21,10.0,39.0,60,1805.0,11.9,DRV108,Clear,Completed
+T00443,R04,Township - Cantt Station,BUS-1048,Mini,2026-05-10,Weekend,12:35,13:33,6.0,16.0,30,610.0,11.5,DRV124,Clear,Completed
+T00086,R08,Shahdara - Ferozepur Road,BUS-1040,Mini,2026-04-03,Weekday,17:41,18:11,0.0,18.0,30,630.0,19.9,DRV124,Clear,Completed
+T00083,R07,Gulberg - Thokar Niaz Baig,BUS-1040,Standard,2026-04-11,Weekend,21:15,22:26,10.0,20.0,60,950.0,11.3,DRV102,Rain,Completed
+T00066,R09,Green Town - Mall Road,BUS-1023,Standard,2026-03-17,Weekday,17:06,17:31,0.0,45.0,60,2005.0,12.0,DRV121,Cloudy,Completed
+T00012,R05,Wapda Town - Data Darbar,BUS-1038,Standard,2026-04-28,Weekday,17:46,18:30,3.0,32.0,60,1420.0,18.7,DRV106,Clear,Completed
+T00342,R11,Valencia Town - Fortress Stadium,BUS-1053,Standard,2026-05-08,Weekday,16:03,17:10,0.0,0.0,60,0.0,17.1,DRV107,Cloudy,Cancelled
+T00530,R03,Johar Town - Anarkali,BUS-1011,Standard,2026-04-21,Weekday,07:52,09:00,5.0,41.0,60,1895.0,12.6,DRV103,Clear,Completed
+T00334,R06,DHA Phase 5 - Liberty Chowk,BUS-1024,Standard,2026-05-14,Weekday,18:30,18:59,1.0,58.0,60,2590.0,16.1,DRV130,Clear,Completed
+T00566,R05,Wapda Town - Data Darbar,BUS-1028,Mini,2026-03-13,Weekday,08:37,09:10,4.0,24.0,30,840.0,9.6,DRV139,CLEAR  ,Completed
+T00608,R11,Valencia Town - Fortress Stadium,BUS-1008,Articulated,2026-04-06,Weekday,14:44,15:51,1.0,52.0,90,2340.0,13.4,DRV131,Clear,Completed
+T00495,R09,Green Town - Mall Road,BUS-1036,Articulated,2026-06-03,Weekday,11:48,12:54,1.0,36.0,90,1620.0,15.7,DRV119,Clear,Completed
+T00286,R08,Shahdara - Ferozepur Road,BUS-1018,Standard,2026-03-16,Weekday,18:19,19:32,3.0,60.0,60,2680.0,8.6,DRV120,Clear,Completed
+T00525,R04,Township - Cantt Station,BUS-1041,Electric,2026-03-19,Weekday,16:58,17:59,,52.0,55,2390.0,0.0,DRV121,Rain,Completed
+T00180,R12,Samanabad - Badami Bagh,BUS-1043,Standard,2026-03-27,Weekday,22:30,23:32,4.0,16.0,60,770.0,12.4,DRV134,Cloudy,Completed
+T00474,R06,DHA Phase 5 - Liberty Chowk,BUS-1017,Standard,2026-05-13,Weekday,15:16,15:46,0.0,17.0,60,815.0,15.0,DRV108,Cloudy,Completed
+T00275,R01,Askari Town - City Centre,BUS-1063,Standard,2026-04-24,Weekday,07:45,08:50,,39.0,60,1755.0,14.9,DRV103,Clear,Completed
+T00050,R09,Green Town - Mall Road,BUS-1051,Mini,2026-05-09,Weekend,19:31,20:16,6.0,7.0,30,245.0,14.1,DRV121,Rain,Completed
+T00594,R10,Iqbal Town - Shalimar Link,BUS-1029,Articulated,2026-05-07,Weekday,13:19,14:21,1.0,32.0,90,1440.0,25.6,DRV116,Rain,Completed
+T00186,R01,Askari Town - City Centre,BUS-1041,Electric,2026-06-27,Weekend,16:56,17:54,3.0,32.0,55,1490.0,0.0,DRV118,Clear,Completed
+T00173,R04,Township - Cantt Station,BUS-1015,Standard,2026-04-06,Weekday,14:48,15:48,0.0,26.0,60,1170.0,19.6,DRV139,Clear,Completed
+T00520,R04,Township - Cantt Station,BUS-1079,Standard,2026-04-05,Weekend,17:42,18:18,4.0,40.0,60,1800.0,10.1,DRV100,Clear,Completed
+T00340,R12,Samanabad - Badami Bagh,BUS-1002,Articulated,2026-05-07,Weekday,19:08,20:01,7.0,53.0,90,2435.0,18.0,DRV125,Clear,Completed
+T00529,R11,Valencia Town - Fortress Stadium,BUS-1056,Articulated,2026-06-03,Weekday,16:31,17:08,5.0,83.0,90,3715.0,21.3,DRV106,Fog,Completed
+T00290,R04,Township - Cantt Station,BUS-1073,Electric,2026-04-26,Weekend,07:54,08:40,0.0,38.0,55,1710.0,0.0,DRV110,Rain,Completed
+T00136,R01,Askari Town - City Centre,BUS-1021,Articulated,2026-06-21,Weekend,08:24,09:11,13.0,27.0,90,1215.0,15.5,DRV139,Rain,Completed
+T00558,R11,Valencia Town - Fortress Stadium,BUS-1055,Standard,2026-03-20,Weekday,19:36,20:04,,27.0,60,1195.0,17.9,DRV130,Cloudy,Completed
+T00149,R03,Johar Town - Anarkali,BUS-1065,Standard,2026-06-08,Weekday,06:12,06:49,10.0,26.0,60,1170.0,20.4,DRV119,Fog,Completed
+T00579,R03,Johar Town - Anarkali,BUS-1021,Standard,2026-04-29,Weekday,08:21,09:00,0.0,65.0,60,2925.0,16.5,DRV139,Clear,Completed
+T00451,R06,DHA Phase 5 - Liberty Chowk,BUS-1074,Mini,2026-06-19,Weekday,21:15,22:24,4.0,10.0,30,400.0,12.5,DRV117,Cloudy,Completed
+T00465,R10,Iqbal Town - Shalimar Link,BUS-1077,Standard,2026-04-15,Weekday,15:20,16:21,13.0,23.0,60,1085.0,18.7,DRV120,Fog,Completed
+T00587,R11,Valencia Town - Fortress Stadium,BUS-1071,Standard,2026-03-07,Weekend,10:39,11:09,3.0,16.0,60,720.0,13.1,DRV104,Clear,Completed
+T00063,R08,Shahdara - Ferozepur Road,BUS-1024,Articulated,2026-04-14,Weekday,17:21,18:13,5.0,97.0,90,4415.0,16.8,DRV107,Clear,Completed
+T00449,R07,Gulberg - Thokar Niaz Baig,BUS-1049,Mini,2026-04-26,Weekend,22:12,23:08,2.0,9.0,30,315.0,15.3,DRV130,Clear,Completed
+T00258,R08,Shahdara - Ferozepur Road,BUS-1027,Standard,2026-03-01,Weekend,18:05,19:02,3.0,38.0,60,1710.0,19.9,DRV125,Rain,Completed
+T00492,R07,Gulberg - Thokar Niaz Baig,BUS-1078,Mini,2026-03-02,Weekday,20:14,21:22,1.0,11.0,30,385.0,18.6,DRV128,Fog,Completed
+T00524,R08,Shahdara - Ferozepur Road,BUS-1060,Articulated,2026-03-12,Weekday,19:29,20:09,9.0,14.0,90,680.0,17.3,DRV129,Rain,Completed
+T00312,R05,Wapda Town - Data Darbar,BUS-1029,Articulated,2026-03-20,Weekday,16:05,17:27,15.0,85.0,90,3825.0,24.3,DRV137,Rain,Completed
+T00248,R11,Valencia Town - Fortress Stadium,BUS-1079,Articulated,2026-06-26,Weekday,22:35,23:20,10.0,43.0,90,1985.0,17.0,DRV128,Cloudy,Completed
+T00256,R05,Wapda Town - Data Darbar,BUS-1062,Mini,2026-03-17,Weekday,08:09,09:23,4.0,22.0,30,770.0,19.6,DRV125,CLOUDY  ,Completed
+T00355,R08,Shahdara - Ferozepur Road,BUS-1051,Mini,2026-03-10,Weekday,09:21,10:03,0.0,30.0,30,1050.0,15.1,DRV124,Rain,Completed
+T00018,R11,Valencia Town - Fortress Stadium,BUS-1024,Standard,2026-05-09,Weekend,20:36,21:44,7.0,5.0,60,275.0,11.4,DRV126,Clear,Completed
+T00188,R07,Gulberg - Thokar Niaz Baig,BUS-1042,Mini,2026-03-24,Weekday,21:59,22:58,16.0,8.0,30,280.0,8.1,DRV106,Fog,Completed
+T00292,R03,Johar Town - Anarkali,BUS-1017,Standard,2026-05-19,Weekday,16:31,17:28,6.0,65.0,60,2905.0,14.7,DRV124,,Completed
+T00061,R05,Wapda Town - Data Darbar,BUS-1030,Mini,2026-05-29,Weekday,15:33,16:19,9.0,7.0,30,245.0,11.4,DRV135,Fog,Completed
+T00262,R01,Askari Town - City Centre,BUS-1009,Standard,2026-04-09,Weekday,17:27,18:33,0.0,0.0,60,0.0,17.9,DRV130,Cloudy,Cancelled
+T00091,R11,Valencia Town - Fortress Stadium,BUS-1025,Articulated,2026-03-10,Weekday,10:37,11:27,6.0,24.0,90,1130.0,22.7,DRV119,Clear,Completed
+T00393,R07,Gulberg - Thokar Niaz Baig,BUS-1001,Standard,2026-06-07,Weekend,18:08,19:07,5.0,41.0,60,1825.0,15.1,DRV132,Cloudy,Completed
+T00454,R03,Johar Town - Anarkali,BUS-1032,Standard,2026-04-10,Weekday,17:48,18:42,7.0,51.0,60,2295.0,8.3,DRV108,Heatwave,Completed
+T00324,R06,DHA Phase 5 - Liberty Chowk,BUS-1060,Mini,2026-05-04,Weekday,19:43,20:09,0.0,11.0,30,385.0,13.2,DRV111,Clear,Completed
+T00251,R08,Shahdara - Ferozepur Road,BUS-1069,Articulated,2026-06-07,Weekend,15:07,16:18,10.0,50.0,90,2250.0,16.8,DRV123,RAIN  ,Completed
+T00360,R03,Johar Town - Anarkali,BUS-1027,Standard,2026-06-14,Weekend,17:06,17:48,1.0,30.0,60,1330.0,10.7,DRV125,Cloudy,Completed
+T00161,R07,Gulberg - Thokar Niaz Baig,BUS-1057,Electric,2026-06-01,Weekday,12:26,13:30,3.0,26.0,55,1170.0,0.0,DRV104,Clear,Completed
+T00121,R03,Johar Town - Anarkali,BUS-1055,Standard,2026-05-08,Weekday,14:53,16:00,0.0,22.0,60,990.0,9.0,DRV102,Cloudy,Completed
+T00030,R08,Shahdara - Ferozepur Road,BUS-1020,Standard,2026-06-25,Weekday,07:27,08:16,7.0,53.0,60,2385.0,8.0,DRV116,Rain,Completed
+T00488,R03,Johar Town - Anarkali,BUS-1052,Standard,2026-05-11,Weekday,17:11,17:56,0.0,27.0,60,1215.0,18.2,DRV126,Clear,Completed
+T00521,R09,Green Town - Mall Road,BUS-1078,Articulated,2026-03-27,Weekday,15:17,16:02,11.0,29.0,90,1305.0,21.0,DRV119,Clear,Completed
+T00473,R01,Askari Town - City Centre,BUS-1016,Articulated,2026-04-20,Weekday,17:36,18:46,13.0,53.0,90,2385.0,19.0,DRV109,Heatwave,Completed
+T00365,R06,DHA Phase 5 - Liberty Chowk,BUS-1022,Mini,2026-06-28,Weekend,08:13,09:17,0.0,12.0,30,420.0,17.6,DRV108,Cloudy,Completed
+T00405,R03,Johar Town - Anarkali,BUS-1069,Standard,2026-05-18,Weekday,18:34,19:40,9.0,36.0,60,1620.0,9.3,DRV138,Cloudy,Completed
+T00415,R04,Township - Cantt Station,BUS-1011,Standard,2026-05-16,Weekend,17:39,18:14,0.0,28.0,60,1260.0,13.0,DRV110,Clear,Completed
+T00243,R08,Shahdara - Ferozepur Road,BUS-1057,Standard,2026-04-21,Weekday,08:42,09:34,0.0,32.0,60,1490.0,8.4,DRV112,Cloudy,Completed
+T00104,R06,DHA Phase 5 - Liberty Chowk,BUS-1042,Standard,2026-03-17,Weekday,08:53,10:01,8.0,49.0,60,2205.0,16.2,DRV114,RAIN  ,Completed
+T00174,R03,Johar Town - Anarkali,BUS-1005,Electric,2026-04-20,Weekday,22:35,23:23,0.0,10.0,55,450.0,0.0,DRV132,Clear,Completed
+T00215,R03,Johar Town - Anarkali,BUS-1004,Mini,2026-04-15,Weekday,17:31,18:15,8.0,14.0,30,470.0,21.9,DRV133,CLEAR  ,Completed
+T00081,R12,Samanabad - Badami Bagh,BUS-1036,Mini,2026-06-19,Weekday,17:54,18:45,0.0,26.0,30,910.0,21.1,DRV100,Clear,Completed
+T00305,R09,Green Town - Mall Road,BUS-1037,Standard,2026-06-15,Weekday,18:41,19:49,0.0,58.0,60,2610.0,10.3,DRV102,Clear,Completed
+T00356,R04,Township - Cantt Station,BUS-1013,Standard,2026-04-26,Weekend,13:54,14:57,7.0,15.0,60,725.0,12.4,DRV101,Rain,Completed
+T00004,R05,Wapda Town - Data Darbar,BUS-1046,Mini,2026-06-02,Weekday,08:59,09:58,10.0,25.0,30,875.0,15.7,DRV139,Clear,Completed
+T00409,R12,Samanabad - Badami Bagh,BUS-1046,Mini,2026-04-22,Weekday,08:41,09:47,4.0,26.0,30,910.0,11.7,DRV136,Clear,Completed
+T00010,R08,Shahdara - Ferozepur Road,BUS-1059,Standard,2026-03-07,Weekend,08:10,09:19,1.0,18.0,60,860.0,16.3,DRV138,Rain,Completed
+T00053,R05,Wapda Town - Data Darbar,BUS-1031,Mini,2026-04-30,Weekday,15:22,16:03,2.0,13.0,30,455.0,18.9,DRV101,Clear,Completed
+T00389,R03,Johar Town - Anarkali,BUS-1035,Articulated,2026-04-16,Weekday,21:10,21:37,2.0,32.0,90,1440.0,16.4,DRV127,Rain,Completed
+T00246,R06,DHA Phase 5 - Liberty Chowk,BUS-1015,Standard,2026-04-28,Weekday,18:45,19:31,2.0,58.0,60,2590.0,16.3,DRV120,Cloudy,Completed
+T00163,R01,Askari Town - City Centre,BUS-1010,Mini,2026-05-06,Weekday,08:20,09:30,0.0,17.0,30,595.0,,DRV118,Clear,Completed
+T00615,R08,Shahdara - Ferozepur Road,BUS-1076,Electric,2026-03-15,Weekend,19:30,20:27,10.0,33.0,55,1485.0,0.0,DRV128,Rain,Completed
+T00588,R12,Samanabad - Badami Bagh,BUS-1041,Mini,2026-03-18,Weekday,09:07,10:20,7.0,21.0,30,715.0,20.2,DRV114,Heatwave,Completed
+T00531,R04,Township - Cantt Station,BUS-1049,Mini,2026-06-22,Weekday,17:51,18:22,6.0,9.0,30,315.0,17.3,DRV118,Cloudy,Completed
+T00237,R09,Green Town - Mall Road,BUS-1031,Articulated,2026-06-26,Weekday,12:02,12:50,0.0,54.0,90,2410.0,21.3,DRV106,Rain,Completed
+T00380,R12,Samanabad - Badami Bagh,BUS-1073,Articulated,2026-03-04,Weekday,10:05,10:34,0.0,45.0,90,2025.0,15.5,DRV104,Clear,Completed
+T00041,R04,Township - Cantt Station,BUS-1010,Standard,2026-05-14,Weekday,09:28,10:22,1.0,48.0,60,2160.0,15.2,DRV110,Cloudy,Completed
+T00478,R03,Johar Town - Anarkali,BUS-1043,Mini,2026-06-18,Weekday,17:15,18:21,2.0,27.0,30,945.0,20.2,DRV100,Clear,Completed
+T00006,R03,Johar Town - Anarkali,BUS-1020,Standard,2026-03-27,Weekday,17:43,18:49,0.0,40.0,60,1800.0,16.5,DRV115,Cloudy,Completed
+T00346,R12,Samanabad - Badami Bagh,BUS-1065,Electric,2026-04-12,Weekend,05:05,05:38,1.0,24.0,55,1060.0,0.0,DRV105,Clear,Completed
+T00330,R04,Township - Cantt Station,BUS-1063,Standard,2026-06-06,Weekend,07:54,09:00,3.0,30.0,60,1400.0,17.2,DRV101,Clear,Completed
+T00039,R06,DHA Phase 5 - Liberty Chowk,BUS-1016,Articulated,2026-03-16,Weekday,09:19,10:29,3.0,63.0,90,2885.0,17.6,DRV135,Cloudy,Completed
+T00242,R06,DHA Phase 5 - Liberty Chowk,BUS-1054,Articulated,2026-05-26,Weekday,20:47,21:27,0.0,38.0,90,1690.0,15.4,DRV135,Rain,Completed
+T00426,R01,Askari Town - City Centre,BUS-1026,Articulated,2026-04-20,Weekday,17:29,18:03,2.0,60.0,90,2680.0,19.4,DRV100,Rain,Completed
+T00575,R02,Model Town - Railway Station,BUS-1075,Mini,2026-06-27,Weekend,08:01,09:07,10.0,11.0,30,365.0,9.6,DRV128,Clear,Completed
+T00068,R10,Iqbal Town - Shalimar Link,BUS-1075,Electric,2026-03-11,Weekday,08:48,09:42,3.0,54.0,55,2410.0,0.0,DRV119,Heatwave,Completed
+T00125,R12,Samanabad - Badami Bagh,BUS-1022,Electric,2026-05-22,Weekday,09:09,10:04,14.0,44.0,55,1980.0,0.0,DRV104,Rain,Completed
+T00040,R04,Township - Cantt Station,BUS-1036,Standard,2026-04-18,Weekend,19:39,20:43,3.0,3.0,60,135.0,13.7,DRV119,Cloudy,Completed
+T00537,R12,Samanabad - Badami Bagh,BUS-1077,Articulated,2026-04-24,Weekday,13:27,14:30,3.0,18.0,90,860.0,18.4,DRV127,Cloudy,Completed
+T00482,R01,Askari Town - City Centre,BUS-1068,Standard,2026-06-22,Weekday,08:24,09:24,3.0,51.0,60,2295.0,,DRV138,Cloudy,Completed
+T00196,R09,Green Town - Mall Road,BUS-1011,Standard,2026-05-08,Weekday,10:33,11:26,0.0,28.0,60,1260.0,17.5,DRV131,Clear,Completed
+T00148,R12,Samanabad - Badami Bagh,BUS-1023,Mini,2026-03-18,Weekday,15:52,17:02,4.0,8.0,30,280.0,19.6,DRV130,Clear,Completed
+T00361,R08,Shahdara - Ferozepur Road,BUS-1075,Mini,2026-03-25,Weekday,07:26,07:57,4.0,14.0,30,470.0,9.7,DRV129,Cloudy,Completed
+T00556,R08,Shahdara - Ferozepur Road,BUS-1013,Electric,2026-03-26,Weekday,08:31,09:04,2.0,43.0,55,1935.0,0.0,DRV139,Cloudy,Completed
+T00436,R12,Samanabad - Badami Bagh,BUS-1026,Articulated,2026-04-27,Weekday,08:01,08:36,2.0,56.0,90,2520.0,22.3,DRV105,Clear,Completed
+T00347,R02,Model Town - Railway Station,BUS-1005,Mini,2026-03-13,Weekday,16:29,17:12,0.0,,30,875.0,14.5,DRV111,Fog,Completed
+T00446,R01,Askari Town - City Centre,BUS-1011,Standard,2026-05-08,Weekday,21:18,22:07,7.0,28.0,60,1260.0,18.0,DRV114,Clear,Completed
+T00032,R03,Johar Town - Anarkali,BUS-1045,Standard,2026-03-06,Weekday,19:50,20:17,0.0,13.0,60,585.0,10.9,DRV106,Clear,Completed
+T00375,R09,Green Town - Mall Road,BUS-1067,Standard,2026-05-09,Weekend,07:14,07:52,0.0,18.0,60,810.0,12.6,DRV139,Clear,Completed
+T00096,R09,Green Town - Mall Road,BUS-1059,Articulated,2026-04-04,Weekend,09:52,10:50,3.0,58.0,90,2610.0,23.5,DRV107,Rain,Completed
+T00338,R08,Shahdara - Ferozepur Road,BUS-1028,Standard,2026-03-05,Weekday,17:00,17:45,0.0,37.0,60,1645.0,10.7,DRV115,Clear,Completed
+T00453,R03,Johar Town - Anarkali,BUS-1013,Standard,2026-05-27,Weekday,20:48,21:56,3.0,24.0,60,1080.0,8.8,DRV134,Cloudy,Completed
+T00224,R05,Wapda Town - Data Darbar,BUS-1064,Standard,2026-03-31,Weekday,18:43,19:46,4.0,36.0,60,1620.0,13.4,DRV105,Cloudy,Completed
+T00302,R10,Iqbal Town - Shalimar Link,BUS-1009,Standard,2026-05-17,Weekend,18:39,19:25,7.0,43.0,60,1915.0,9.5,DRV121,Clear,Completed
+T00198,R07,Gulberg - Thokar Niaz Baig,BUS-1008,Standard,2026-03-01,Weekend,16:02,17:02,8.0,27.0,60,1215.0,17.8,DRV103,Cloudy,Completed
+T00075,R10,Iqbal Town - Shalimar Link,BUS-1042,Standard,2026-06-13,Weekend,07:22,08:18,5.0,34.0,60,1530.0,12.5,DRV110,Clear,Completed
+T00261,R12,Samanabad - Badami Bagh,BUS-1021,Electric,2026-06-21,Weekend,08:59,09:41,0.0,33.0,55,1485.0,0.0,DRV123,Cloudy,Completed
+T00352,R08,Shahdara - Ferozepur Road,BUS-1072,Standard,2026-04-22,Weekday,07:41,08:26,0.0,32.0,60,1440.0,17.9,DRV136,Clear,Completed
+T00062,R12,Samanabad - Badami Bagh,BUS-1047,Standard,2026-05-31,Weekend,17:05,17:58,10.0,18.0,60,810.0,13.7,DRV137,Clear,Completed
+T00517,R09,Green Town - Mall Road,BUS-1066,Standard,2026-05-01,Weekday,08:21,09:23,7.0,50.0,60,2230.0,12.3,DRV106,Fog,Completed
+T00263,R03,Johar Town - Anarkali,BUS-1061,Articulated,2026-05-06,Weekday,05:44,06:30,0.0,11.0,90,495.0,26.8,DRV108,Cloudy,Completed
+T00077,R07,Gulberg - Thokar Niaz Baig,BUS-1056,Mini,2026-06-14,Weekend,16:34,17:34,6.0,16.0,30,560.0,10.6,DRV131,Heatwave,Completed
+T00580,R10,Iqbal Town - Shalimar Link,BUS-1001,Electric,2026-06-18,Weekday,12:33,13:36,7.0,19.0,55,855.0,0.0,DRV117,Clear,Completed
+T00617,R03,Johar Town - Anarkali,BUS-1025,Standard,2026-03-11,Weekday,17:07,17:38,2.0,68.0,60,3060.0,18.8,DRV102,Clear,Completed
+T00187,R05,Wapda Town - Data Darbar,BUS-1004,Articulated,2026-06-25,Weekday,16:14,17:26,13.0,80.0,90,3600.0,25.8,DRV111,Rain,Completed
+T00605,R09,Green Town - Mall Road,BUS-1022,Electric,2026-03-09,Weekday,16:24,16:54,0.0,55.0,55,2475.0,0.0,DRV126,Fog,Completed
+T00069,R07,Gulberg - Thokar Niaz Baig,BUS-1022,Standard,2026-05-19,Weekday,21:06,21:44,0.0,21.0,60,945.0,11.7,DRV115,Clear,Completed
+T00378,R06,DHA Phase 5 - Liberty Chowk,BUS-1021,Articulated,2026-05-05,Weekday,06:57,08:03,0.0,71.0,90,3195.0,17.5,DRV106,Clear,Completed
+T00574,R03,Johar Town - Anarkali,BUS-1005,Standard,2026-06-27,Weekend,16:18,16:56,,18.0,60,860.0,11.5,DRV129,Clear,Completed
+T00119,R07,Gulberg - Thokar Niaz Baig,BUS-1028,Standard,2026-06-05,Weekday,10:07,10:50,0.0,25.0,60,1105.0,14.8,DRV102,Clear,Completed
+T00005,R10,Iqbal Town - Shalimar Link,BUS-1046,Standard,2026-03-09,Weekday,08:18,08:48,0.0,49.0,60,2205.0,20.1,DRV129,Clear,Completed
+T00603,R07,Gulberg - Thokar Niaz Baig,BUS-1056,Standard,2026-04-06,Weekday,09:28,10:31,3.0,45.0,60,2025.0,11.0,DRV126,Clear,Completed
+T00487,R09,Green Town - Mall Road,BUS-1072,Articulated,2026-03-26,Weekday,09:45,10:53,10.0,58.0,90,2610.0,19.0,DRV109,Rain,Completed
+T00576,R10,Iqbal Town - Shalimar Link,BUS-1025,Standard,2026-03-26,Weekday,19:14,19:46,0.0,4.0,60,180.0,11.2,DRV126,Cloudy,Completed
+T00219,R09,Green Town - Mall Road,BUS-1072,Standard,2026-03-25,Weekday,09:22,10:15,11.0,32.0,60,1490.0,9.1,DRV129,Cloudy,Completed
+T00020,R04,Township - Cantt Station,BUS-1012,Standard,2026-04-27,Weekday,08:29,09:09,0.0,46.0,60,2070.0,14.2,DRV135,Clear,Completed
+T00379,R09,Green Town - Mall Road,BUS-1009,Articulated,2026-05-20,Weekday,16:49,17:32,5.0,69.0,90,3155.0,24.7,DRV127,Clear,Completed
+T00366,R09,Green Town - Mall Road,BUS-1068,Articulated,2026-05-21,Weekday,07:22,08:25,3.0,54.0,90,2480.0,21.2,DRV126,Clear,Completed
+T00118,R02,Model Town - Railway Station,BUS-1056,Mini,2026-03-20,Weekday,16:43,17:26,13.0,25.0,30,875.0,14.2,DRV138,Clear,Completed
+T00403,R03,Johar Town - Anarkali,BUS-1076,Mini,2026-06-14,Weekend,16:32,17:16,3.0,14.0,30,490.0,18.1,DRV129,Rain,Completed
+T00079,R12,Samanabad - Badami Bagh,BUS-1063,Standard,2026-05-10,Weekend,12:14,12:58,12.0,21.0,60,995.0,21.3,DRV109,Clear,Completed
+T00057,R10,Iqbal Town - Shalimar Link,BUS-1013,Mini,2026-04-14,Weekday,16:04,17:04,3.0,33.0,30,1155.0,8.2,DRV131,Clear,Completed
+T00058,R07,Gulberg - Thokar Niaz Baig,BUS-1078,Electric,2026-05-21,Weekday,13:09,14:06,5.0,24.0,55,1080.0,0.0,DRV117,Fog,Completed
+T00181,R09,Green Town - Mall Road,BUS-1035,Standard,2026-06-07,Weekend,17:51,19:08,8.0,45.0,60,2025.0,16.5,DRV115,Rain,Completed
+T00481,R12,Samanabad - Badami Bagh,BUS-1013,Articulated,2026-03-07,Weekend,20:04,20:59,6.0,43.0,90,1935.0,22.3,DRV123,Clear,Completed
+T00043,R04,Township - Cantt Station,BUS-1051,Electric,2026-05-18,Weekday,07:26,08:32,1.0,37.0,55,1645.0,0.0,DRV131,Rain,Completed
+T00458,R04,Township - Cantt Station,BUS-1008,Articulated,2026-05-03,Weekend,08:18,09:08,5.0,51.0,90,2345.0,22.0,DRV133,Rain,Completed
+T00570,R01,Askari Town - City Centre,BUS-1016,Mini,2026-03-11,Weekday,08:05,09:20,5.0,25.0,30,855.0,20.4,DRV130,Clear,Completed
+T00082,R12,Samanabad - Badami Bagh,BUS-1069,Standard,2026-05-15,Weekday,16:55,17:37,8.0,37.0,60,1715.0,15.5,DRV135,Cloudy,Completed
+T00134,R11,Valencia Town - Fortress Stadium,BUS-1027,Mini,2026-06-03,Weekday,19:05,20:28,17.0,5.0,30,155.0,13.1,DRV111,Heatwave,Completed
+T00260,R01,Askari Town - City Centre,BUS-1025,Standard,2026-06-09,Weekday,06:59,07:40,6.0,30.0,60,1400.0,14.4,DRV127,Rain,Completed
+T00285,R10,Iqbal Town - Shalimar Link,BUS-1039,Standard,2026-03-14,Weekend,13:26,13:58,0.0,13.0,60,565.0,13.0,DRV128,Clear,Completed
+T00519,R06,DHA Phase 5 - Liberty Chowk,BUS-1041,Standard,2026-03-06,Weekday,17:47,18:31,0.0,31.0,60,1395.0,16.1,DRV113,Clear,Completed
+T00162,R08,Shahdara - Ferozepur Road,BUS-1064,Articulated,2026-04-14,Weekday,18:35,19:40,0.0,95.0,90,4255.0,15.5,DRV127,Clear,Completed
+T00585,R03,Johar Town - Anarkali,BUS-1004,Mini,2026-04-17,Weekday,17:00,18:10,5.0,26.0,30,910.0,13.4,DRV133,Cloudy,Completed
+T00315,R03,Johar Town - Anarkali,BUS-1076,Electric,2026-06-12,Weekday,06:05,07:16,3.0,31.0,55,1445.0,0.0,DRV109,Clear,Completed
+T00193,R05,Wapda Town - Data Darbar,BUS-1078,Standard,2026-05-27,Weekday,19:45,20:29,0.0,25.0,60,1125.0,16.9,DRV123,Clear,Completed
+T00582,R01,Askari Town - City Centre,BUS-1057,Standard,2026-04-30,Weekday,14:27,15:25,0.0,9.0,60,455.0,14.7,DRV106,Cloudy,Completed
+T00499,R09,Green Town - Mall Road,BUS-1072,Mini,2026-06-02,Weekday,14:10,15:13,14.0,14.0,30,470.0,13.3,DRV121,RAIN  ,Completed
+T00618,R02,Model Town - Railway Station,BUS-1015,Standard,2026-05-24,Weekend,07:07,07:48,0.0,46.0,60,2070.0,8.9,DRV106,Clear,Completed
+T00294,R09,Green Town - Mall Road,BUS-1035,Mini,2026-04-14,Weekday,14:24,15:09,3.0,8.0,30,280.0,8.4,DRV101,Fog,Completed
+T00351,R07,Gulberg - Thokar Niaz Baig,BUS-1061,Electric,2026-05-01,Weekday,17:11,18:18,3.0,49.0,55,2255.0,0.0,DRV108,Rain,Completed
+T00307,R10,Iqbal Town - Shalimar Link,BUS-1042,Electric,2026-06-23,Weekday,06:41,07:20,4.0,12.0,55,520.0,0.0,DRV106,Clear,Completed
+T00448,R03,Johar Town - Anarkali,BUS-1031,Standard,2026-06-08,Weekday,15:11,15:57,9.0,29.0,60,1305.0,19.4,DRV107,Clear,Completed
+T00596,R05,Wapda Town - Data Darbar,BUS-1073,Standard,2026-03-23,Weekday,17:42,18:22,6.0,32.0,60,1440.0,11.3,DRV120,Rain,Completed
+T00105,R03,Johar Town - Anarkali,BUS-1016,Mini,2026-05-16,Weekend,18:09,18:47,5.0,33.0,30,1135.0,,DRV101,Clear,Completed
+T00354,R06,DHA Phase 5 - Liberty Chowk,BUS-1060,Articulated,2026-05-22,Weekday,18:35,19:39,0.0,91.0,90,4095.0,13.2,DRV132,Clear,Completed
+T00190,R12,Samanabad - Badami Bagh,BUS-1051,Standard,2026-04-02,Weekday,05:21,06:17,180.0,16.0,60,700.0,17.4,DRV139,Cloudy,Completed
+T00140,R12,Samanabad - Badami Bagh,BUS-1011,Mini,2026-06-17,Weekday,07:10,07:55,3.0,20.0,30,750.0,20.7,DRV127,Clear,Completed
+T00158,R05,Wapda Town - Data Darbar,BUS-1040,Articulated,2026-05-02,Weekend,08:04,09:06,9.0,47.0,90,2115.0,25.6,DRV105,Clear,Completed
+T00408,R05,Wapda Town - Data Darbar,BUS-1026,Articulated,2026-05-09,Weekend,08:45,09:18,8.0,27.0,90,1195.0,20.3,DRV124,Clear,Completed
+T00017,R04,Township - Cantt Station,BUS-1035,Articulated,2026-03-01,Weekend,16:14,16:45,2.0,32.0,90,1440.0,25.0,DRV115,Clear,Completed
+T00416,R05,Wapda Town - Data Darbar,BUS-1070,Mini,2026-04-15,Weekday,12:12,13:10,0.0,7.0,30,245.0,18.3,DRV105,Cloudy,Completed
+T00610,R12,Samanabad - Badami Bagh,BUS-1006,Articulated,2026-06-17,Weekday,16:09,16:54,0.0,96.0,90,4370.0,25.3,DRV110,Clear,Completed
+T00434,R07,Gulberg - Thokar Niaz Baig,BUS-1009,Articulated,2026-04-29,Weekday,08:10,09:19,4.0,72.0,90,3240.0,18.9,DRV125,Cloudy,Completed
+T00442,R06,DHA Phase 5 - Liberty Chowk,BUS-1076,Standard,2026-05-08,Weekday,19:48,20:43,0.0,33.0,60,1485.0,8.1,DRV118,Clear,Completed
+T00122,R01,Askari Town - City Centre,BUS-1021,Standard,2026-03-10,Weekday,16:36,17:34,8.0,52.0,60,2390.0,12.1,DRV120,Rain,Completed
+T00450,R11,Valencia Town - Fortress Stadium,BUS-1025,Electric,2026-06-28,Weekend,16:02,17:11,9.0,22.0,55,970.0,0.0,DRV119,Clear,Completed
+T00103,R05,Wapda Town - Data Darbar,BUS-1006,Standard,2026-03-16,Weekday,18:05,19:12,0.0,36.0,60,1620.0,17.0,DRV101,Fog,Completed
+T00053,R05,Wapda Town - Data Darbar,BUS-1031,Mini,2026-04-30,Weekday,15:22,16:03,2.0,13.0,30,455.0,18.9,DRV101,Clear,Completed
+T00412,R04,Township - Cantt Station,BUS-1011,Articulated,2026-06-09,Weekday,15:44,17:06,14.0,31.0,90,1395.0,15.3,DRV100,,Completed
+T00598,R03,Johar Town - Anarkali,BUS-1064,Articulated,2026-03-16,Weekday,12:31,13:05,0.0,41.0,90,1895.0,26.0,DRV134,Fog,Completed
+T00383,R05,Wapda Town - Data Darbar,BUS-1069,Mini,2026-04-26,Weekend,18:01,19:04,8.0,12.0,30,420.0,15.5,DRV125,Clear,Completed
+T00147,R11,Valencia Town - Fortress Stadium,BUS-1074,Standard,2026-04-17,Weekday,06:50,07:19,0.0,31.0,60,1395.0,11.4,DRV106,Clear,Completed
+T00287,R02,Model Town - Railway Station,BUS-1071,Mini,2026-04-15,Weekday,07:19,08:04,4.0,21.0,30,735.0,,DRV128,Clear,Completed
+T00528,R10,Iqbal Town - Shalimar Link,BUS-1022,Standard,2026-03-21,Weekend,11:21,12:05,6.0,10.0,60,500.0,15.9,DRV115,Heatwave,Completed
+T00098,R02,Model Town - Railway Station,BUS-1079,Standard,2026-05-26,Weekday,09:24,10:32,3.0,48.0,60,2160.0,9.5,DRV101,Cloudy,Completed
+T00609,R10,Iqbal Town - Shalimar Link,BUS-1065,Mini,2026-05-14,Weekday,13:16,14:21,0.0,13.0,30,505.0,21.6,DRV123,Clear,Completed
+T00129,R12,Samanabad - Badami Bagh,BUS-1057,Mini,2026-04-27,Weekday,15:12,16:09,12.0,8.0,30,260.0,14.7,DRV103,Fog,Completed
+T00306,R01,Askari Town - City Centre,BUS-1043,Standard,2026-03-14,Weekend,08:24,09:05,6.0,30.0,60,1350.0,15.7,DRV105,,Completed
+T00313,R09,Green Town - Mall Road,BUS-1010,Standard,2026-04-19,Weekend,12:34,13:55,13.0,12.0,60,590.0,16.0,DRV119,Rain,Completed
+T00485,R01,Askari Town - City Centre,BUS-1029,Electric,2026-04-05,Weekend,10:25,11:34,2.0,3.0,55,135.0,0.0,DRV139,Clear,Completed
+T00591,R07,Gulberg - Thokar Niaz Baig,BUS-1002,Mini,2026-04-06,Weekday,07:10,07:56,4.0,28.0,30,,14.9,DRV133,Heatwave,Completed
+T00111,R07,Gulberg - Thokar Niaz Baig,BUS-1060,Standard,2026-04-28,Weekday,17:20,18:26,14.0,,60,1260.0,17.3,DRV109,Clear,Completed
+T00445,R04,Township - Cantt Station,BUS-1041,Mini,2026-03-24,Weekday,07:29,08:38,5.0,27.0,30,995.0,,DRV112,Clear,Completed
+T00362,R09,Green Town - Mall Road,BUS-1074,Standard,2026-05-03,Weekend,17:35,18:27,0.0,38.0,60,1690.0,14.8,DRV111,Clear,Completed
+T00363,R03,Johar Town - Anarkali,BUS-1031,Mini,2026-03-17,Weekday,16:38,17:26,3.0,21.0,30,715.0,20.3,DRV138,Clear,Completed
+T00418,R01,Askari Town - City Centre,BUS-1068,Standard,2026-04-22,Weekday,15:32,16:17,2.0,26.0,60,1170.0,21.3,DRV116,Clear,Completed
+T00143,R12,Samanabad - Badami Bagh,BUS-1054,Standard,2026-05-18,Weekday,07:16,08:07,13.0,27.0,60,1215.0,15.7,DRV133,Clear,Completed
+T00513,R08,Shahdara - Ferozepur Road,BUS-1002,Mini,2026-04-22,Weekday,07:33,08:31,14.0,24.0,30,820.0,18.1,DRV134,Fog,Completed
+T00007,R08,Shahdara - Ferozepur Road,BUS-1051,Standard,2026-06-27,Weekend,15:43,16:32,4.0,3.0,60,135.0,11.2,DRV120,Cloudy,Completed
+T00475,R08,Shahdara - Ferozepur Road,BUS-1041,Articulated,2026-05-02,Weekend,15:35,16:41,2.0,28.0,90,1240.0,16.4,DRV127,Clear,Completed
+T00238,R11,Valencia Town - Fortress Stadium,BUS-1013,Articulated,2026-03-22,Weekend,07:41,09:00,11.0,43.0,90,1985.0,26.5,DRV127,Cloudy,Completed
+T00346,R12,Samanabad - Badami Bagh,BUS-1065,Electric,2026-04-12,Weekend,05:05,05:38,1.0,24.0,55,1060.0,0.0,DRV105,Clear,Completed
+T00059,R09,Green Town - Mall Road,BUS-1031,Mini,2026-04-29,Weekday,17:17,18:04,2.0,17.0,30,595.0,19.6,DRV128,Clear,Completed
+T00233,R05,Wapda Town - Data Darbar,BUS-1031,Standard,2026-05-28,Weekday,09:25,10:12,2.0,43.0,60,1935.0,18.3,DRV136,Clear,Completed
+T00523,R12,Samanabad - Badami Bagh,BUS-1010,Articulated,2026-05-15,Weekday,17:28,18:34,2.0,79.0,90,3555.0,17.4,DRV134,Cloudy,Completed
+T00204,R04,Township - Cantt Station,BUS-1030,Mini,2026-06-08,Weekday,14:18,14:57,0.0,11.0,30,365.0,12.5,DRV120,Clear,Completed
+T00424,R01,Askari Town - City Centre,BUS-1035,Mini,2026-05-09,Weekend,18:23,19:36,9.0,26.0,30,960.0,20.6,DRV136,Heatwave,Completed
+T00319,R01,Askari Town - City Centre,BUS-1006,Standard,2026-04-21,Weekday,16:44,17:41,7.0,45.0,60,2025.0,13.5,DRV115,Clear,Completed
+T00003,R03,Johar Town - Anarkali,BUS-1077,Articulated,2026-04-13,Weekday,08:48,09:35,1.0,64.0,90,2880.0,14.3,DRV122,Clear,Completed
+T00573,R09,Green Town - Mall Road,BUS-1063,Articulated,2026-04-29,Weekday,16:17,16:50,5.0,67.0,90,3015.0,14.6,DRV130,Rain,Completed
+T00218,R01,Askari Town - City Centre,BUS-1012,Articulated,2026-04-05,Weekend,09:32,10:51,10.0,48.0,90,2210.0,24.3,DRV106,Clear,Completed
+T00047,R08,Shahdara - Ferozepur Road,BUS-1019,Articulated,2026-04-05,Weekend,17:15,17:57,0.0,42.0,90,1890.0,17.5,DRV108,Clear,Completed
+T00226,R01,Askari Town - City Centre,BUS-1010,Articulated,2026-06-09,Weekday,14:22,15:30,8.0,48.0,90,2210.0,15.6,DRV124,Heatwave,Completed
+T00019,R02,Model Town - Railway Station,BUS-1031,Standard,2026-04-25,Weekend,12:55,13:27,4.0,3.0,60,135.0,8.8,DRV106,Clear,Completed
+T00169,R05,Wapda Town - Data Darbar,BUS-1041,Standard,2026-03-19,Weekday,09:24,10:28,0.0,42.0,60,1940.0,11.5,DRV110,Clear,Completed
+T00539,R08,Shahdara - Ferozepur Road,BUS-1059,Mini,2026-03-15,Weekend,21:05,21:39,0.0,6.0,30,190.0,21.8,DRV117,Cloudy,Completed
+T00423,R04,Township - Cantt Station,BUS-1078,Standard,2026-06-15,Weekday,16:09,16:43,3.0,49.0,60,2205.0,20.9,DRV131,Clear,Completed
+T00461,R08,Shahdara - Ferozepur Road,BUS-1034,Mini,2026-03-08,Weekend,17:56,18:55,8.0,11.0,30,385.0,19.1,DRV139,Clear,Completed
+T00496,R08,Shahdara - Ferozepur Road,BUS-1014,Standard,2026-04-07,Weekday,07:33,08:11,4.0,26.0,60,1220.0,19.6,DRV132,Cloudy,Completed
+T00284,R04,Township - Cantt Station,BUS-1017,Standard,2026-06-17,Weekday,18:44,19:29,0.0,35.0,60,1575.0,14.3,DRV112,,Completed
+T00447,R03,Johar Town - Anarkali,BUS-1010,Standard,2026-03-28,Weekend,09:51,10:55,8.0,42.0,60,1890.0,14.5,DRV121,Clear,Completed
+T00308,R04,Township - Cantt Station,BUS-1006,Electric,2026-04-22,Weekday,17:46,19:00,15.0,42.0,55,1890.0,0.0,DRV106,Cloudy,Completed
+T00094,R06,DHA Phase 5 - Liberty Chowk,BUS-1039,Standard,2026-03-25,Weekday,17:46,18:58,5.0,44.0,60,1980.0,16.8,DRV102,Cloudy,Completed
+T00214,R04,Township - Cantt Station,BUS-1058,Standard,2026-06-15,Weekday,15:43,16:29,0.0,30.0,60,1350.0,18.7,DRV131,Clear,Completed
+T00259,R07,Gulberg - Thokar Niaz Baig,BUS-1006,Mini,2026-05-03,Weekend,18:21,19:26,5.0,11.0,30,365.0,9.8,DRV121,Clear,Completed
+T00350,R07,Gulberg - Thokar Niaz Baig,BUS-1013,Articulated,2026-05-01,Weekday,16:51,17:36,10.0,65.0,90,2925.0,14.9,DRV110,Rain,Completed
+T00107,R08,Shahdara - Ferozepur Road,BUS-1038,Standard,2026-04-16,Weekday,07:32,08:18,7.0,50.0,60,2230.0,8.6,DRV133,Clear,Completed
+T00116,R03,Johar Town - Anarkali,BUS-1003,Standard,2026-06-06,Weekend,10:00,10:36,180.0,18.0,60,810.0,15.9,DRV109,Clear,Completed
+T00397,R10,Iqbal Town - Shalimar Link,BUS-1066,Articulated,2026-03-23,Weekday,11:37,12:47,4.0,18.0,90,810.0,20.2,DRV114,Clear,Completed
+T00540,R09,Green Town - Mall Road,BUS-1039,Standard,2026-06-22,Weekday,09:40,10:57,10.0,52.0,60,2340.0,17.6,DRV137,Cloudy,Completed
+T00336,R03,Johar Town - Anarkali,BUS-1035,Standard,2026-05-31,Weekend,07:21,08:35,9.0,12.0,60,540.0,12.4,DRV128,Clear,Completed
+T00037,R01,Askari Town - City Centre,BUS-1032,Standard,2026-04-25,Weekend,17:27,18:32,2.0,45.0,60,2005.0,9.6,DRV112,Clear,Completed
+T00376,R08,Shahdara - Ferozepur Road,BUS-1079,Electric,2026-06-14,Weekend,16:07,17:15,1.0,17.0,55,765.0,0.0,DRV139,Rain,Completed
+T00205,R05,Wapda Town - Data Darbar,BUS-1054,Mini,2026-05-24,Weekend,12:17,12:48,3.0,10.0,30,330.0,21.3,DRV111,Clear,Completed
+T00245,R06,DHA Phase 5 - Liberty Chowk,BUS-1014,Standard,2026-04-28,Weekday,16:31,17:40,11.0,52.0,60,2340.0,16.4,DRV137,Clear,Completed
+T00222,R01,Askari Town - City Centre,BUS-1069,Standard,2026-06-24,Weekday,19:30,20:12,0.0,23.0,60,1035.0,20.9,DRV117,Rain,Completed
+T00247,R04,Township - Cantt Station,BUS-1062,Standard,2026-03-24,Weekday,08:24,09:18,3.0,37.0,60,1645.0,9.9,DRV111,Clear,Completed
+T00511,R09,Green Town - Mall Road,BUS-1042,Standard,2026-03-01,Weekend,10:25,11:31,5.0,11.0,60,475.0,21.4,DRV112,Clear,Completed
+T00422,R06,DHA Phase 5 - Liberty Chowk,BUS-1033,Standard,2026-05-13,Weekday,20:43,21:20,0.0,27.0,60,1265.0,18.3,DRV115,Clear,Completed
+T00250,R12,Samanabad - Badami Bagh,BUS-1021,Mini,2026-05-02,Weekend,15:50,16:29,0.0,2.0,30,70.0,8.5,DRV118,Clear,Completed
+T00123,R10,Iqbal Town - Shalimar Link,BUS-1050,Standard,2026-05-28,Weekday,07:54,08:25,0.0,41.0,60,1845.0,14.1,DRV105,Fog,Completed
+T00542,R05,Wapda Town - Data Darbar,BUS-1073,Standard,2026-05-28,Weekday,17:46,18:51,4.0,63.0,60,2835.0,,DRV110,Fog,Completed
+T00165,R03,Johar Town - Anarkali,BUS-1073,Articulated,2026-06-01,Weekday,10:59,12:09,9.0,44.0,90,1980.0,24.6,DRV102,Fog,Completed
+T00544,R03,Johar Town - Anarkali,BUS-1047,Articulated,2026-04-05,Weekend,05:07,06:21,11.0,28.0,90,1260.0,25.7,DRV128,Rain,Completed
+T00526,R08,Shahdara - Ferozepur Road,BUS-1065,Standard,2026-03-09,Weekday,10:29,11:04,0.0,27.0,60,1215.0,18.8,DRV108,Clear,Completed
+T00240,R12,Samanabad - Badami Bagh,BUS-1039,Articulated,2026-04-14,Weekday,14:18,15:28,19.0,51.0,90,2295.0,24.6,DRV122,Heatwave,Completed
+T00460,R09,Green Town - Mall Road,BUS-1010,Articulated,2026-05-15,Weekday,10:38,11:48,0.0,38.0,90,1710.0,,DRV131,Clear,Completed
+T00381,R04,Township - Cantt Station,BUS-1079,Electric,2026-04-22,Weekday,16:27,17:12,0.0,42.0,55,1890.0,0.0,DRV100,Clear,Completed
+T00296,R04,Township - Cantt Station,BUS-1075,Articulated,2026-06-11,Weekday,20:54,21:33,3.0,29.0,90,1305.0,16.3,DRV122,Clear,Completed
+T00538,R01,Askari Town - City Centre,BUS-1072,Articulated,2026-06-17,Weekday,17:17,18:15,7.0,60.0,90,,21.1,DRV102,Cloudy,Completed
+T00071,R11,Valencia Town - Fortress Stadium,BUS-1034,Standard,2026-04-03,Weekday,16:42,17:26,7.0,56.0,60,2570.0,9.6,DRV109,Rain,Completed
+T00359,R12,Samanabad - Badami Bagh,BUS-1005,Standard,2026-03-13,Weekday,08:21,09:14,6.0,46.0,60,2070.0,,DRV106,Rain,Completed
+T00329,R11,Valencia Town - Fortress Stadium,BUS-1038,Articulated,2026-04-06,Weekday,07:04,07:53,3.0,,90,3015.0,22.0,DRV116,Clear,Completed
+T00099,R09,Green Town - Mall Road,BUS-1004,Standard,2026-05-18,Weekday,07:52,08:46,0.0,46.0,60,2070.0,17.1,DRV102,Clear,Completed
+T00620,R06,DHA Phase 5 - Liberty Chowk,BUS-1067,Standard,2026-05-04,Weekday,16:32,17:41,8.0,59.0,60,2655.0,9.4,DRV100,Rain,Completed
+T00585,R03,Johar Town - Anarkali,BUS-1004,Mini,2026-04-17,Weekday,17:00,18:10,5.0,26.0,30,910.0,13.4,DRV133,CLOUDY  ,Completed
+T00031,R12,Samanabad - Badami Bagh,BUS-1070,Standard,2026-05-30,Weekend,05:04,06:13,0.0,15.0,60,675.0,15.6,DRV137,Clear,Completed
+T00411,R05,Wapda Town - Data Darbar,BUS-1012,Articulated,2026-06-08,Weekday,17:54,19:01,0.0,86.0,90,3870.0,23.5,DRV110,Cloudy,Completed
+T00128,R01,Askari Town - City Centre,BUS-1070,Standard,2026-04-06,Weekday,18:54,19:24,0.0,40.0,60,1780.0,16.3,DRV137,Clear,Completed
+T00002,R04,Township - Cantt Station,BUS-1000,Standard,2026-05-17,Weekend,08:41,09:56,6.0,45.0,60,2005.0,13.9,DRV117,Clear,Completed
+T00534,R06,DHA Phase 5 - Liberty Chowk,BUS-1048,Standard,2026-04-06,Weekday,08:44,09:46,0.0,55.0,60,2525.0,16.8,DRV125,Rain,Completed
+T00028,R10,Iqbal Town - Shalimar Link,BUS-1033,Electric,2026-06-12,Weekday,05:52,07:00,8.0,29.0,55,1305.0,0.0,DRV108,Cloudy,Completed
+T00090,R11,Valencia Town - Fortress Stadium,BUS-1036,Standard,2026-06-25,Weekday,08:40,09:22,1.0,0.0,60,0.0,11.6,DRV129,Cloudy,Cancelled
+T00309,R07,Gulberg - Thokar Niaz Baig,BUS-1061,Articulated,2026-06-16,Weekday,07:00,07:55,3.0,77.0,90,3465.0,17.1,DRV138,CLEAR  ,Completed
+T00074,R10,Iqbal Town - Shalimar Link,BUS-1023,Electric,2026-06-06,Weekend,09:02,09:38,0.0,17.0,55,815.0,0.0,DRV117,Cloudy,Completed
+T00501,R11,Valencia Town - Fortress Stadium,BUS-1000,Standard,2026-06-24,Weekday,08:39,09:29,9.0,53.0,60,2385.0,14.4,DRV134,Clear,Completed
+T00172,R09,Green Town - Mall Road,BUS-1071,Standard,2026-03-14,Weekend,19:46,20:38,4.0,12.0,60,590.0,13.1,DRV136,Clear,Completed
+T00398,R07,Gulberg - Thokar Niaz Baig,BUS-1029,Standard,2026-06-20,Weekend,17:56,18:59,0.0,40.0,60,1800.0,15.0,DRV110,Clear,Completed
+T00532,R10,Iqbal Town - Shalimar Link,BUS-1011,Articulated,2026-03-26,Weekday,18:19,19:28,8.0,44.0,90,1980.0,25.9,DRV122,Clear,Completed
+T00456,R10,Iqbal Town - Shalimar Link,BUS-1048,Electric,2026-05-10,Weekend,15:28,16:12,1.0,85.0,55,765.0,0.0,DRV132,Clear,Completed
+T00369,R11,Valencia Town - Fortress Stadium,BUS-1006,Mini,2026-06-19,Weekday,16:24,17:08,4.0,26.0,30,890.0,19.0,DRV118,Clear,Completed
+T00092,R07,Gulberg - Thokar Niaz Baig,BUS-1035,Mini,2026-03-14,Weekend,15:36,16:19,0.0,10.0,30,350.0,8.3,DRV125,Clear,Completed
+T00386,R07,Gulberg - Thokar Niaz Baig,BUS-1006,Electric,2026-06-17,Weekday,08:14,09:24,6.0,36.0,55,1620.0,0.0,DRV136,Clear,Completed
+T00550,R05,Wapda Town - Data Darbar,BUS-1066,Mini,2026-04-02,Weekday,11:49,13:04,7.0,13.0,30,455.0,18.3,DRV112,Cloudy,Completed
+T00126,R11,Valencia Town - Fortress Stadium,BUS-1019,Standard,2026-06-05,Weekday,16:43,17:44,0.0,53.0,60,2365.0,12.5,DRV120,Cloudy,Completed
+T00616,R09,Green Town - Mall Road,BUS-1039,Mini,2026-04-13,Weekday,09:47,10:19,0.0,16.0,30,560.0,9.8,DRV114,Clear,Completed
+T00316,R05,Wapda Town - Data Darbar,BUS-1058,Standard,2026-06-02,Weekday,07:24,08:24,0.0,58.0,60,2660.0,15.7,DRV133,Fog,Completed
+T00013,R11,Valencia Town - Fortress Stadium,BUS-1046,Articulated,2026-03-26,Weekday,17:34,18:32,0.0,68.0,90,3060.0,21.4,DRV107,Clear,Completed
+T00551,R06,DHA Phase 5 - Liberty Chowk,BUS-1044,Articulated,2026-03-24,Weekday,05:00,05:36,7.0,4.0,90,180.0,18.8,DRV128,Clear,Completed
+T00387,R09,Green Town - Mall Road,BUS-1045,Standard,2026-05-10,Weekend,16:16,16:53,6.0,40.0,60,1800.0,18.2,DRV121,Clear,Completed
+T00182,R09,Green Town - Mall Road,BUS-1036,Standard,2026-04-08,Weekday,17:44,18:59,5.0,48.0,60,2210.0,12.4,DRV117,Rain,Completed
+T00433,R10,Iqbal Town - Shalimar Link,BUS-1010,Articulated,2026-05-23,Weekend,21:18,22:05,0.0,19.0,90,855.0,22.4,DRV128,Clear,Completed
+T00239,R01,Askari Town - City Centre,BUS-1075,Standard,2026-03-29,Weekend,15:37,16:51,5.0,19.0,60,835.0,11.1,DRV129,Clear,Completed
+T00115,R07,Gulberg - Thokar Niaz Baig,BUS-1003,Mini,2026-06-07,Weekend,16:41,17:43,2.0,18.0,30,630.0,16.5,DRV117,Rain,Completed
+T00512,R06,DHA Phase 5 - Liberty Chowk,BUS-1042,Electric,2026-05-01,Weekday,18:41,19:19,5.0,58.0,55,2660.0,0.0,DRV134,Fog,Completed
+T00494,R10,Iqbal Town - Shalimar Link,BUS-1031,Electric,2026-05-13,Weekday,15:56,17:16,10.0,29.0,55,1305.0,0.0,DRV102,Cloudy,Completed
+T00144,R02,Model Town - Railway Station,BUS-1076,Mini,2026-03-31,Weekday,07:26,08:33,2.0,25.0,30,855.0,14.4,DRV131,Clear,Completed
+T00384,R05,Wapda Town - Data Darbar,BUS-1018,Electric,2026-03-19,Weekday,19:50,20:58,2.0,0.0,55,0.0,0.0,DRV135,Clear,Cancelled
+T00015,R11,Valencia Town - Fortress Stadium,BUS-1039,Standard,2026-05-10,Weekend,15:38,16:30,0.0,14.0,60,630.0,21.0,DRV112,Clear,Completed
+T00599,R06,DHA Phase 5 - Liberty Chowk,BUS-1043,Articulated,2026-04-07,Weekday,09:48,10:51,2.0,74.0,90,3330.0,24.2,DRV128,Clear,Completed
+T00055,R03,Johar Town - Anarkali,BUS-1048,Articulated,2026-06-04,Weekday,17:10,17:58,4.0,66.0,90,2970.0,21.1,DRV136,Cloudy,Completed
+T00209,R12,Samanabad - Badami Bagh,BUS-1027,Mini,2026-03-07,Weekend,16:38,17:15,10.0,16.0,30,560.0,10.6,DRV135,Clear,Completed
+T00345,R10,Iqbal Town - Shalimar Link,BUS-1026,Standard,2026-04-03,Weekday,21:22,22:41,9.0,,60,1265.0,12.1,DRV131,Rain,Completed
+T00132,R06,DHA Phase 5 - Liberty Chowk,BUS-1018,Standard,2026-05-26,Weekday,09:54,11:01,0.0,35.0,60,1555.0,20.2,DRV137,CLEAR  ,Completed
+T00175,R01,Askari Town - City Centre,BUS-1040,Standard,2026-05-31,Weekend,14:29,15:03,0.0,14.0,60,610.0,20.5,DRV139,Clear,Completed
+T00489,R05,Wapda Town - Data Darbar,BUS-1003,Standard,2026-06-28,Weekend,16:47,17:32,3.0,9.0,60,405.0,18.9,DRV111,Rain,Completed
+T00192,R08,Shahdara - Ferozepur Road,BUS-1059,Mini,2026-04-12,Weekend,17:00,17:41,0.0,13.0,30,455.0,17.7,DRV107,Clear,Completed
+T00271,R12,Samanabad - Badami Bagh,BUS-1068,Standard,2026-05-21,Weekday,16:17,16:54,7.0,34.0,60,1530.0,9.1,DRV109,Clear,Completed
+T00395,R12,Samanabad - Badami Bagh,BUS-1066,Mini,2026-04-15,Weekday,17:14,17:45,2.0,15.0,30,525.0,13.2,DRV113,Clear,Completed
+T00124,R05,Wapda Town - Data Darbar,BUS-1044,Mini,2026-03-29,Weekend,08:32,09:37,0.0,12.0,30,420.0,15.4,DRV122,Clear,Completed
+T00139,R09,Green Town - Mall Road,BUS-1013,Articulated,2026-03-21,Weekend,18:08,18:55,6.0,39.0,90,1755.0,22.0,DRV135,Rain,Completed
+T00052,R03,Johar Town - Anarkali,BUS-1053,Mini,2026-03-24,Weekday,11:13,12:08,1.0,8.0,30,280.0,12.7,DRV117,Clear,Completed
+T00221,R01,Askari Town - City Centre,BUS-1067,Articulated,2026-05-29,Weekday,14:27,15:37,4.0,35.0,90,1575.0,20.9,DRV106,Clear,Completed
+T00113,R06,DHA Phase 5 - Liberty Chowk,BUS-1013,Articulated,2026-04-22,Weekday,16:48,17:40,0.0,82.0,90,3690.0,26.6,DRV122,CLEAR  ,Completed
+T00266,R02,Model Town - Railway Station,BUS-1010,Mini,2026-03-18,Weekday,16:24,17:20,9.0,15.0,30,575.0,12.4,DRV117,Rain,Completed
+T00429,R11,Valencia Town - Fortress Stadium,BUS-1060,Standard,2026-03-13,Weekday,18:35,19:27,0.0,49.0,60,2255.0,10.7,DRV109,Cloudy,Completed
+T00273,R04,Township - Cantt Station,BUS-1020,Standard,2026-04-25,Weekend,16:03,16:47,0.0,24.0,60,1080.0,9.7,DRV100,Clear,Completed
+T00343,R08,Shahdara - Ferozepur Road,BUS-1034,Standard,2026-05-10,Weekend,17:13,18:22,0.0,37.0,60,1665.0,12.2,DRV133,Clear,Completed
+T00257,R03,Johar Town - Anarkali,BUS-1058,Articulated,2026-04-04,Weekend,11:04,12:10,1.0,12.0,90,540.0,18.6,DRV123,Cloudy,Completed
+T00183,R02,Model Town - Railway Station,BUS-1044,Articulated,2026-05-09,Weekend,21:52,22:45,6.0,19.0,90,855.0,17.1,DRV105,Clear,Completed
+T00106,R01,Askari Town - City Centre,BUS-1008,Standard,2026-06-09,Weekday,10:11,10:57,5.0,34.0,60,1530.0,9.8,DRV107,Clear,Completed
+T00301,R06,DHA Phase 5 - Liberty Chowk,BUS-1050,Standard,2026-05-15,Weekday,11:46,13:04,9.0,15.0,60,675.0,9.8,DRV136,Rain,Completed
+T00557,R08,Shahdara - Ferozepur Road,BUS-1004,Mini,2026-03-14,Weekend,07:46,08:34,7.0,17.0,30,645.0,8.3,DRV100,Clear,Completed
+T00459,R01,Askari Town - City Centre,BUS-1062,Mini,2026-03-17,Weekday,06:06,07:08,6.0,12.0,30,420.0,9.4,DRV124,Clear,Completed
+T00241,R06,DHA Phase 5 - Liberty Chowk,BUS-1002,Standard,2026-03-27,Weekday,10:06,11:01,180.0,15.0,60,725.0,12.5,DRV107,Clear,Completed
+T00231,R07,Gulberg - Thokar Niaz Baig,BUS-1017,Standard,2026-06-09,Weekday,09:15,10:32,12.0,45.0,60,2075.0,16.3,DRV106,Clear,Completed
+T00154,R05,Wapda Town - Data Darbar,BUS-1003,Articulated,2026-06-10,Weekday,07:40,08:42,12.0,59.0,90,2655.0,20.2,DRV110,Fog,Completed
+T00327,R03,Johar Town - Anarkali,BUS-1058,Articulated,2026-05-16,Weekend,08:38,09:26,4.0,32.0,90,1440.0,18.9,DRV122,Rain,Completed
+T00502,R10,Iqbal Town - Shalimar Link,BUS-1070,Mini,2026-03-31,Weekday,16:29,17:23,3.0,19.0,30,715.0,,DRV115,Clear,Completed
+T00440,R08,Shahdara - Ferozepur Road,BUS-1039,Standard,2026-05-29,Weekday,16:29,17:36,2.0,55.0,60,2455.0,14.1,DRV134,Clear,Completed
+T00295,R01,Askari Town - City Centre,BUS-1007,Mini,2026-04-30,Weekday,17:14,17:56,7.0,18.0,30,630.0,11.5,DRV134,Clear,Completed
+T00151,R02,Model Town - Railway Station,BUS-1047,Mini,2026-04-25,Weekend,17:57,18:47,1.0,13.0,30,455.0,21.6,DRV131,Fog,Completed
+T00557,R08,Shahdara - Ferozepur Road,BUS-1004,Mini,2026-03-14,Weekend,07:46,08:34,7.0,17.0,30,645.0,8.3,DRV100,Clear,Completed
+T00164,R05,Wapda Town - Data Darbar,BUS-1019,Standard,2026-05-10,Weekend,16:39,17:46,8.0,38.0,60,1710.0,15.0,DRV137,Clear,Completed
+T00168,R12,Samanabad - Badami Bagh,BUS-1015,Standard,2026-06-19,Weekday,12:48,13:43,7.0,22.0,60,970.0,15.9,DRV129,Clear,Completed
+T00396,R06,DHA Phase 5 - Liberty Chowk,BUS-1033,Standard,2026-06-26,Weekday,07:41,08:31,5.0,46.0,60,2070.0,17.9,DRV117,Clear,Completed
+T00207,R03,Johar Town - Anarkali,BUS-1052,Mini,2026-04-30,Weekday,08:54,10:04,0.0,28.0,30,980.0,19.3,DRV135,Clear,Completed
+T00189,R05,Wapda Town - Data Darbar,BUS-1020,Standard,2026-05-22,Weekday,14:08,15:12,7.0,25.0,60,1175.0,11.8,DRV121,Clear,Completed
+T00439,R09,Green Town - Mall Road,BUS-1070,Mini,2026-03-04,Weekday,10:58,11:43,0.0,13.0,30,505.0,14.5,DRV117,Clear,Completed
+T00325,R10,Iqbal Town - Shalimar Link,BUS-1073,Articulated,2026-04-14,Weekday,19:47,20:57,1.0,45.0,90,2025.0,17.0,DRV110,Clear,Completed
+T00146,R11,Valencia Town - Fortress Stadium,BUS-1005,Articulated,2026-05-07,Weekday,07:33,08:41,9.0,60.0,90,2680.0,20.8,DRV130,Heatwave,Completed
+T00431,R09,Green Town - Mall Road,BUS-1042,Mini,2026-03-07,Weekend,17:03,17:45,4.0,8.0,30,280.0,14.7,DRV128,Clear,Completed
+T00227,R10,Iqbal Town - Shalimar Link,BUS-1011,Standard,2026-04-01,Weekday,07:09,07:58,0.0,49.0,60,2205.0,18.4,DRV106,Cloudy,Completed
+T00217,R08,Shahdara - Ferozepur Road,BUS-1001,Standard,2026-05-19,Weekday,20:58,21:54,1.0,30.0,60,1400.0,8.2,DRV126,Cloudy,Completed
+T00195,R04,Township - Cantt Station,BUS-1070,Articulated,2026-05-16,Weekend,07:28,08:36,10.0,39.0,90,1755.0,14.1,DRV103,Fog,Completed
+T00203,R04,Township - Cantt Station,BUS-1069,Standard,2026-05-16,Weekend,16:45,17:13,0.0,37.0,60,,18.4,DRV114,Clear,Completed
+T00299,R01,Askari Town - City Centre,BUS-1075,Standard,2026-05-15,Weekday,08:07,09:06,1.0,,60,1620.0,21.4,DRV125,Cloudy,Completed
+T00568,R03,Johar Town - Anarkali,BUS-1021,Standard,2026-06-10,Weekday,07:11,07:58,1.0,53.0,60,2385.0,9.7,DRV126,Clear,Completed
+T00484,R12,Samanabad - Badami Bagh,BUS-1049,Standard,2026-04-14,Weekday,10:19,10:59,0.0,40.0,60,1780.0,11.9,DRV116,Cloudy,Completed
+T00466,R04,Township - Cantt Station,BUS-1000,Articulated,2026-03-28,Weekend,15:47,16:28,0.0,50.0,90,2250.0,26.5,DRV125,Clear,Completed
+T00441,R06,DHA Phase 5 - Liberty Chowk,BUS-1017,Standard,2026-03-30,Weekday,13:23,14:32,18.0,0.0,60,0.0,,DRV133,Rain,Cancelled
+T00390,R06,DHA Phase 5 - Liberty Chowk,BUS-1010,Standard,2026-06-02,Weekday,14:28,15:17,2.0,29.0,60,1305.0,14.8,DRV138,Clear,Completed
+T00606,R09,Green Town - Mall Road,BUS-1074,Standard,2026-05-12,Weekday,08:11,09:00,0.0,38.0,60,1710.0,15.8,DRV119,Rain,Completed
+T00176,R03,Johar Town - Anarkali,BUS-1060,Standard,2026-05-18,Weekday,09:21,10:22,4.0,58.0,60,2590.0,15.5,DRV119,Cloudy,Completed
+T00572,R11,Valencia Town - Fortress Stadium,BUS-1046,Mini,2026-04-08,Weekday,05:15,05:54,2.0,12.0,30,420.0,21.8,DRV139,Clear,Completed
+T00095,R08,Shahdara - Ferozepur Road,BUS-1046,Standard,2026-04-16,Weekday,07:18,08:03,0.0,31.0,60,1445.0,10.5,DRV134,Cloudy,Completed
+T00230,R04,Township - Cantt Station,BUS-1035,Articulated,2026-03-22,Weekend,08:17,09:01,0.0,31.0,90,1395.0,19.9,DRV127,Cloudy,Completed
+T00437,R03,Johar Town - Anarkali,BUS-1013,Standard,2026-03-13,Weekday,18:35,19:03,0.0,38.0,60,1710.0,18.8,DRV105,Clear,Completed
+T00281,R03,Johar Town - Anarkali,BUS-1039,Standard,2026-04-22,Weekday,15:40,16:53,4.0,0.0,60,0.0,21.3,DRV124,Clear,Cancelled
+T00404,R10,Iqbal Town - Shalimar Link,BUS-1012,Standard,2026-04-18,Weekend,07:12,08:14,4.0,27.0,60,1195.0,17.6,DRV138,Clear,Completed
+T00601,R06,DHA Phase 5 - Liberty Chowk,BUS-1011,Standard,2026-03-08,Weekend,08:33,09:15,3.0,27.0,60,1215.0,10.7,DRV128,Cloudy,Completed
+T00229,R02,Model Town - Railway Station,BUS-1071,Standard,2026-04-15,Weekday,16:50,17:37,2.0,35.0,60,1625.0,8.2,DRV105,CLOUDY  ,Completed
+T00101,R10,Iqbal Town - Shalimar Link,BUS-1047,Mini,2026-03-20,Weekday,16:53,17:56,7.0,25.0,30,855.0,13.7,DRV102,Fog,Completed
+T00291,R07,Gulberg - Thokar Niaz Baig,BUS-1057,Mini,2026-04-20,Weekday,11:27,12:07,4.0,10.0,30,350.0,11.0,DRV117,Clear,Completed
+T00567,R02,Model Town - Railway Station,BUS-1069,Mini,2026-04-24,Weekday,18:47,20:06,11.0,24.0,30,890.0,12.5,DRV136,Clear,Completed
+T00367,R05,Wapda Town - Data Darbar,BUS-1020,Mini,2026-04-24,Weekday,15:01,15:58,8.0,4.0,30,140.0,8.7,DRV117,Rain,Completed
+T00054,R04,Township - Cantt Station,BUS-1047,Mini,2026-05-19,Weekday,08:42,09:26,12.0,23.0,30,785.0,21.3,DRV116,Clear,Completed
+T00228,R01,Askari Town - City Centre,BUS-1052,Electric,2026-04-26,Weekend,09:08,09:38,0.0,,55,990.0,0.0,DRV132,Clear,Completed
+T00392,R10,Iqbal Town - Shalimar Link,BUS-1046,Articulated,2026-06-07,Weekend,19:35,20:20,4.0,33.0,90,1465.0,25.5,DRV109,Cloudy,Completed
+T00613,R09,Green Town - Mall Road,BUS-1013,Articulated,2026-06-14,Weekend,08:18,09:08,2.0,45.0,90,2075.0,18.8,DRV110,Clear,Completed
+T00274,R08,Shahdara - Ferozepur Road,BUS-1015,Electric,2026-05-06,Weekday,18:16,18:56,5.0,39.0,55,1755.0,0.0,DRV117,Clear,Completed
+T00155,R03,Johar Town - Anarkali,BUS-1077,Mini,2026-05-26,Weekday,06:04,06:52,8.0,11.0,30,385.0,13.1,DRV102,Rain,Completed
+T00252,R01,Askari Town - City Centre,BUS-1033,Mini,2026-04-26,Weekend,22:06,23:12,0.0,10.0,30,350.0,12.2,DRV128,Clear,Completed
+T00276,R10,Iqbal Town - Shalimar Link,BUS-1001,Standard,2026-03-21,Weekend,07:36,08:47,3.0,30.0,60,1350.0,11.2,DRV102,Clear,Completed
+T00508,R10,Iqbal Town - Shalimar Link,BUS-1029,Standard,2026-03-17,Weekday,14:46,16:02,11.0,25.0,60,1175.0,14.9,DRV139,Cloudy,Completed
+T00159,R11,Valencia Town - Fortress Stadium,BUS-1025,Standard,2026-03-09,Weekday,09:19,10:00,6.0,42.0,60,1890.0,19.1,DRV107,Clear,Completed
+T00272,R06,DHA Phase 5 - Liberty Chowk,BUS-1007,Standard,2026-05-21,Weekday,16:41,17:18,8.0,57.0,60,2565.0,17.8,DRV115,Rain,Completed
+T00045,R01,Askari Town - City Centre,BUS-1078,Articulated,2026-06-26,Weekday,13:51,14:48,3.0,42.0,90,1870.0,26.8,DRV128,Rain,Completed
+T00202,R08,Shahdara - Ferozepur Road,BUS-1030,Standard,2026-04-05,Weekend,18:48,19:23,3.0,31.0,60,1395.0,19.3,DRV101,Clear,Completed
+T00114,R10,Iqbal Town - Shalimar Link,BUS-1028,Articulated,2026-03-20,Weekday,08:06,08:56,3.0,52.0,90,2320.0,18.1,DRV136,Cloudy,Completed
+T00547,R11,Valencia Town - Fortress Stadium,BUS-1029,Standard,2026-06-13,Weekend,08:25,09:26,6.0,31.0,60,1395.0,14.7,DRV134,Clear,Completed
+T00212,R06,DHA Phase 5 - Liberty Chowk,BUS-1005,Articulated,2026-05-03,Weekend,18:46,19:42,1.0,60.0,90,2700.0,25.8,DRV126,Clear,Completed
+T00109,R06,DHA Phase 5 - Liberty Chowk,BUS-1058,Articulated,2026-03-09,Weekday,16:37,17:37,0.0,64.0,90,2880.0,18.3,DRV118,Clear,Completed
+T00321,R03,Johar Town - Anarkali,BUS-1052,Standard,2026-06-04,Weekday,18:17,19:09,1.0,60.0,60,2680.0,17.0,DRV113,Clear,Completed
+T00170,R10,Iqbal Town - Shalimar Link,BUS-1050,Mini,2026-03-25,Weekday,14:32,15:34,8.0,9.0,30,365.0,20.3,DRV105,Rain,Completed
+T00080,R12,Samanabad - Badami Bagh,BUS-1065,Standard,2026-05-30,Weekend,18:30,19:10,0.0,37.0,60,,15.7,DRV138,Clear,Completed
+T00051,R12,Samanabad - Badami Bagh,BUS-1054,Standard,2026-04-29,Weekday,21:34,22:00,0.0,20.0,60,950.0,16.3,DRV105,Fog,Completed
+T00085,R06,DHA Phase 5 - Liberty Chowk,BUS-1009,Mini,2026-06-20,Weekend,07:58,08:56,4.0,12.0,30,,18.1,DRV109,Rain,Completed
+T00009,R05,Wapda Town - Data Darbar,BUS-1065,Standard,2026-06-04,Weekday,09:37,10:29,0.0,47.0,60,2095.0,13.6,DRV108,Cloudy,Completed
+T00033,R09,Green Town - Mall Road,BUS-1052,Mini,2026-04-22,Weekday,17:59,18:48,9.0,28.0,30,980.0,20.3,DRV121,Heatwave,Completed
+T00100,R05,Wapda Town - Data Darbar,BUS-1053,Electric,2026-03-15,Weekend,19:08,20:00,3.0,5.0,55,275.0,0.0,DRV134,Clear,Completed
+T00110,R09,Green Town - Mall Road,BUS-1029,Articulated,2026-03-13,Weekday,07:41,08:50,,68.0,90,3040.0,23.1,DRV128,Rain,Completed
+T00137,R12,Samanabad - Badami Bagh,BUS-1068,Standard,2026-04-22,Weekday,17:28,18:40,8.0,45.0,60,2025.0,18.5,DRV114,Clear,Completed
+T00331,R05,Wapda Town - Data Darbar,BUS-1068,Standard,2026-04-23,Weekday,17:37,18:47,0.0,40.0,60,1780.0,19.4,DRV114,Clear,Completed
+T00223,R10,Iqbal Town - Shalimar Link,BUS-1009,Articulated,2026-03-23,Weekday,09:13,10:15,0.0,76.0,90,3420.0,23.5,DRV125,Fog,Completed
+T00029,R02,Model Town - Railway Station,BUS-1064,Mini,2026-06-04,Weekday,09:38,10:16,0.0,21.0,30,735.0,10.9,DRV116,Cloudy,Completed
+T00288,R12,Samanabad - Badami Bagh,BUS-1016,Articulated,2026-03-13,Weekday,18:08,18:47,7.0,37.0,90,1665.0,13.9,DRV114,Clear,Completed
+T00546,R08,Shahdara - Ferozepur Road,BUS-1006,Mini,2026-04-22,Weekday,09:28,10:38,5.0,22.0,30,770.0,11.0,DRV122,Rain,Completed
+T00056,R07,Gulberg - Thokar Niaz Baig,BUS-1015,Electric,2026-03-26,Weekday,17:40,18:20,0.0,41.0,55,1845.0,0.0,DRV138,Clear,Completed
+T00157,R02,Model Town - Railway Station,BUS-1078,Standard,2026-03-24,Weekday,11:35,12:14,7.0,31.0,60,1395.0,18.8,DRV113,Clear,Completed
+T00560,R10,Iqbal Town - Shalimar Link,BUS-1010,Articulated,2026-04-15,Weekday,09:03,10:12,180.0,81.0,90,3645.0,18.1,DRV121,Clear,Completed
+T00571,R04,Township - Cantt Station,BUS-1011,Standard,2026-04-04,Weekend,12:11,13:16,1.0,29.0,60,1305.0,16.3,DRV139,Clear,Completed
+T00311,R02,Model Town - Railway Station,BUS-1028,Articulated,2026-04-19,Weekend,19:23,19:59,0.0,31.0,90,1445.0,13.6,DRV116,Clear,Completed
+T00049,R10,Iqbal Town - Shalimar Link,BUS-1053,Electric,2026-03-03,Weekday,17:24,18:26,7.0,43.0,55,1935.0,0.0,DRV124,Rain,Completed
+T00084,R12,Samanabad - Badami Bagh,BUS-1075,Standard,2026-06-25,Weekday,11:42,12:58,10.0,41.0,60,1845.0,14.9,DRV132,Rain,Completed
+T00549,R09,Green Town - Mall Road,BUS-1034,Articulated,2026-03-06,Weekday,15:22,16:17,3.0,9.0,90,385.0,25.9,DRV121,Clear,Completed
+T00034,R11,Valencia Town - Fortress Stadium,BUS-1025,Mini,2026-06-12,Weekday,08:44,09:17,2.0,27.0,30,995.0,20.2,DRV114,CLEAR  ,Completed
+T00438,R05,Wapda Town - Data Darbar,BUS-1016,Articulated,2026-03-11,Weekday,19:19,20:00,2.0,60.0,90,2700.0,23.3,DRV108,Cloudy,Completed
+T00036,R06,DHA Phase 5 - Liberty Chowk,BUS-1033,Articulated,2026-04-21,Weekday,18:21,18:51,4.0,88.0,90,3960.0,25.3,DRV137,Cloudy,Completed
+T00332,R11,Valencia Town - Fortress Stadium,BUS-1033,Mini,2026-06-25,Weekday,10:19,10:59,5.0,9.0,30,295.0,10.5,DRV108,Fog,Completed
+T00064,R06,DHA Phase 5 - Liberty Chowk,BUS-1076,Standard,2026-05-08,Weekday,17:12,17:57,7.0,39.0,60,1755.0,18.1,DRV133,Heatwave,Completed
+T00414,R11,Valencia Town - Fortress Stadium,BUS-1036,Articulated,2026-05-31,Weekend,07:49,08:42,17.0,40.0,90,1850.0,13.1,DRV133,Heatwave,Completed
+T00385,R02,Model Town - Railway Station,BUS-1027,Standard,2026-05-13,Weekday,15:05,15:49,0.0,40.0,60,1800.0,18.5,DRV122,CLOUDY  ,Completed
+T00564,R02,Model Town - Railway Station,BUS-1004,Standard,2026-05-23,Weekend,13:43,14:46,4.0,10.0,60,450.0,18.4,DRV104,Cloudy,Completed
+T00480,R08,Shahdara - Ferozepur Road,BUS-1025,Articulated,2026-03-19,Weekday,16:24,17:31,5.0,73.0,90,3265.0,13.6,DRV118,Cloudy,Completed
+T00323,R10,Iqbal Town - Shalimar Link,BUS-1035,Standard,2026-03-25,Weekday,08:03,08:47,4.0,42.0,60,1890.0,14.4,DRV112,Fog,Completed
+T00373,R03,Johar Town - Anarkali,BUS-1078,Articulated,2026-04-02,Weekday,13:59,14:38,5.0,26.0,90,1170.0,15.2,DRV103,Clear,Completed
+T00452,R02,Model Town - Railway Station,BUS-1031,Standard,2026-04-01,Weekday,06:50,08:02,3.0,35.0,60,1625.0,17.6,DRV105,Clear,Completed
+T00614,R04,Township - Cantt Station,BUS-1053,Standard,2026-03-29,Weekend,18:35,19:45,6.0,30.0,60,,19.8,DRV107,Rain,Completed
+T00235,R12,Samanabad - Badami Bagh,BUS-1063,Standard,2026-05-30,Weekend,18:53,20:02,0.0,26.0,60,1170.0,19.5,DRV126,Clear,Completed
+T00413,R03,Johar Town - Anarkali,BUS-1078,Standard,2026-05-16,Weekend,07:14,08:02,0.0,44.0,60,1980.0,16.5,DRV125,Clear,Completed
+T00478,R03,Johar Town - Anarkali,BUS-1043,Mini,2026-06-18,Weekday,17:15,18:21,2.0,135.0,30,945.0,20.2,DRV100,Clear,Completed
+T00344,R10,Iqbal Town - Shalimar Link,BUS-1025,Articulated,2026-03-18,Weekday,19:32,20:37,1.0,30.0,90,1350.0,,DRV131,Clear,Completed
+T00046,R12,Samanabad - Badami Bagh,BUS-1066,Mini,2026-04-24,Weekday,15:57,16:38,6.0,16.0,30,610.0,14.3,DRV117,Rain,Completed
+T00463,R04,Township - Cantt Station,BUS-1045,Articulated,2026-04-01,Weekday,20:35,21:43,8.0,15.0,90,725.0,23.4,DRV136,Cloudy,Completed
+T00425,R08,Shahdara - Ferozepur Road,BUS-1069,Standard,2026-06-06,Weekend,09:14,10:17,2.0,26.0,60,1170.0,8.8,DRV130,Fog,Completed
+T00559,R07,Gulberg - Thokar Niaz Baig,BUS-1015,Mini,2026-06-08,Weekday,07:14,07:57,18.0,22.0,30,820.0,21.4,DRV130,Rain,Completed
+T00304,R06,DHA Phase 5 - Liberty Chowk,BUS-1044,Standard,2026-03-14,Weekend,07:28,08:19,0.0,20.0,60,900.0,20.4,DRV124,Cloudy,Completed
+T00561,R08,Shahdara - Ferozepur Road,BUS-1045,Mini,2026-04-07,Weekday,08:02,08:59,8.0,27.0,30,945.0,12.2,DRV106,Cloudy,Completed
+T00178,R04,Township - Cantt Station,BUS-1073,Mini,2026-05-14,Weekday,15:46,16:52,2.0,7.0,30,295.0,10.1,DRV102,Clear,Completed
+T00220,R04,Township - Cantt Station,BUS-1060,Electric,2026-03-29,Weekend,18:05,19:11,0.0,28.0,55,1260.0,0.0,DRV135,Clear,Completed
+T00553,R12,Samanabad - Badami Bagh,BUS-1023,Electric,2026-03-12,Weekday,08:42,09:59,11.0,32.0,55,1420.0,0.0,DRV107,Rain,Completed
+T00297,R01,Askari Town - City Centre,BUS-1011,Mini,2026-04-15,Weekday,15:36,16:21,8.0,13.0,30,505.0,15.6,DRV102,Fog,Completed
+T00022,R03,Johar Town - Anarkali,BUS-1062,Standard,2026-04-19,Weekend,17:29,18:14,2.0,28.0,60,1310.0,17.8,DRV135,Clear,Completed
+T00249,R01,Askari Town - City Centre,BUS-1053,Mini,2026-03-02,Weekday,08:24,09:24,0.0,21.0,30,715.0,17.1,DRV131,Clear,Completed
+T00357,R07,Gulberg - Thokar Niaz Baig,BUS-1026,Standard,2026-05-11,Weekday,18:50,19:53,0.0,48.0,60,2140.0,16.9,DRV135,Clear,Completed
+T00421,R09,Green Town - Mall Road,BUS-1040,Standard,2026-06-15,Weekday,09:25,10:35,2.0,51.0,60,2295.0,9.1,DRV130,Clear,Completed
+T00326,R04,Township - Cantt Station,BUS-1060,Mini,2026-05-22,Weekday,08:41,09:44,12.0,27.0,30,925.0,8.3,DRV100,Clear,Completed
+T00310,R04,Township - Cantt Station,BUS-1033,Standard,2026-03-27,Weekday,09:05,10:05,5.0,47.0,60,2115.0,12.3,DRV131,Clear,Completed
+T00200,R07,Gulberg - Thokar Niaz Baig,BUS-1016,Standard,2026-05-24,Weekend,08:55,09:47,5.0,42.0,60,1890.0,10.5,DRV133,Fog,Completed
+T00451,R06,DHA Phase 5 - Liberty Chowk,BUS-1074,Mini,2026-06-19,Weekday,21:15,22:24,4.0,10.0,30,400.0,12.5,DRV117,Cloudy,Completed
+T00138,R04,Township - Cantt Station,BUS-1048,Standard,2026-06-12,Weekday,19:12,20:01,1.0,28.0,60,1240.0,21.8,DRV118,Rain,Completed
+T00025,R10,Iqbal Town - Shalimar Link,BUS-1030,Articulated,2026-05-19,Weekday,16:36,17:38,4.0,,90,1935.0,26.1,DRV120,Clear,Completed
+T00400,R08,Shahdara - Ferozepur Road,BUS-1020,Articulated,2026-05-01,Weekday,08:53,09:47,3.0,67.0,90,3015.0,16.4,DRV137,Clear,Completed
+T00444,R04,Township - Cantt Station,BUS-1052,Standard,2026-04-24,Weekday,15:51,17:00,5.0,20.0,60,900.0,12.0,DRV117,Cloudy,Completed
+T00185,R04,Township - Cantt Station,BUS-1017,Standard,2026-05-25,Weekday,08:14,08:48,6.0,38.0,60,1710.0,13.8,DRV106,Fog,Completed
+T00206,R09,Green Town - Mall Road,BUS-1048,Standard,2026-04-14,Weekday,16:50,17:57,9.0,34.0,60,1530.0,17.7,DRV119,Fog,Completed
+T00135,R06,DHA Phase 5 - Liberty Chowk,BUS-1067,Electric,2026-05-02,Weekend,22:09,22:38,0.0,16.0,55,720.0,0.0,DRV134,Clear,Completed
+T00300,R02,Model Town - Railway Station,BUS-1078,Standard,2026-04-11,Weekend,08:27,09:32,0.0,34.0,60,1580.0,17.1,DRV135,Clear,Completed
+T00117,R02,Model Town - Railway Station,BUS-1076,Mini,2026-03-28,Weekend,13:10,14:01,3.0,5.0,30,175.0,18.1,DRV136,Clear,Completed
+T00213,R10,Iqbal Town - Shalimar Link,BUS-1042,Mini,2026-06-03,Weekday,09:59,11:07,6.0,28.0,30,960.0,18.1,DRV112,Clear,Completed
+T00612,R02,Model Town - Railway Station,BUS-1012,Articulated,2026-03-22,Weekend,18:52,20:06,6.0,52.0,90,2340.0,16.8,DRV123,Clear,Completed
+T00619,R10,Iqbal Town - Shalimar Link,BUS-1044,Standard,2026-06-24,Weekday,16:01,16:42,11.0,40.0,60,1800.0,19.8,DRV137,Clear,Completed
+T00593,R01,Askari Town - City Centre,BUS-1062,Mini,2026-03-30,Weekday,15:21,16:13,1.0,16.0,30,540.0,12.8,DRV120,Rain,Completed
+T00583,R08,Shahdara - Ferozepur Road,BUS-1002,Standard,2026-05-11,Weekday,17:26,18:15,11.0,66.0,60,2970.0,13.0,DRV105,Rain,Completed
+T00468,R12,Samanabad - Badami Bagh,BUS-1017,Mini,2026-06-26,Weekday,15:59,17:05,5.0,9.0,30,315.0,9.3,DRV109,Cloudy,Completed
+T00506,R09,Green Town - Mall Road,BUS-1078,Standard,2026-04-30,Weekday,17:17,18:12,9.0,46.0,60,2050.0,13.8,DRV113,Clear,Completed
+T00518,R11,Valencia Town - Fortress Stadium,BUS-1011,Electric,2026-03-27,Weekday,13:45,14:43,0.0,34.0,55,1530.0,0.0,DRV138,CLOUDY  ,Completed
+T00232,R05,Wapda Town - Data Darbar,BUS-1017,Standard,2026-04-20,Weekday,16:51,17:37,0.0,46.0,60,,12.7,DRV138,Clear,Completed
+T00406,R01,Askari Town - City Centre,BUS-1048,Mini,2026-06-08,Weekday,13:26,14:16,2.0,10.0,30,350.0,17.8,DRV130,Cloudy,Completed
+T00318,R10,Iqbal Town - Shalimar Link,BUS-1060,Mini,2026-06-09,Weekday,15:22,16:13,0.0,4.0,30,140.0,13.4,DRV138,Clear,Completed
+T00184,R08,Shahdara - Ferozepur Road,BUS-1075,Articulated,2026-06-04,Weekday,08:34,09:20,4.0,67.0,90,2995.0,22.7,DRV139,Clear,Completed
+T00545,R03,Johar Town - Anarkali,BUS-1019,Standard,2026-05-29,Weekday,08:33,09:01,1.0,43.0,60,1935.0,21.8,DRV138,Clear,Completed
+T00548,R07,Gulberg - Thokar Niaz Baig,BUS-1040,Articulated,2026-04-19,Weekend,08:55,09:53,6.0,46.0,90,2070.0,17.0,DRV124,Clear,Completed
+T00486,R07,Gulberg - Thokar Niaz Baig,BUS-1074,Standard,2026-03-20,Weekday,09:38,10:27,3.0,38.0,60,1760.0,15.6,DRV108,Clear,Completed
+T00279,R04,Township - Cantt Station,BUS-1025,Mini,2026-03-06,Weekday,07:29,08:16,4.0,20.0,30,,9.2,DRV123,Heatwave,Completed
+T00021,R01,Askari Town - City Centre,BUS-1007,Articulated,2026-05-09,Weekend,21:59,22:48,9.0,27.0,90,1215.0,18.7,DRV125,Rain,Completed
+T00171,R09,Green Town - Mall Road,BUS-1036,Standard,2026-03-31,Weekday,10:03,10:46,0.0,26.0,60,1220.0,16.4,DRV130,Clear,Completed
+T00402,R12,Samanabad - Badami Bagh,BUS-1076,Mini,2026-06-14,Weekend,07:28,08:34,3.0,13.0,30,505.0,20.1,DRV126,Clear,Completed
+T00586,R05,Wapda Town - Data Darbar,BUS-1065,Standard,2026-04-04,Weekend,16:36,17:20,6.0,34.0,60,1530.0,16.7,DRV103,Cloudy,Completed
+T00177,R01,Askari Town - City Centre,BUS-1073,Standard,2026-05-26,Weekday,12:19,13:35,7.0,22.0,60,990.0,16.4,DRV137,Clear,Completed
+T00328,R05,Wapda Town - Data Darbar,BUS-1071,Standard,2026-04-08,Weekday,18:25,19:42,15.0,45.0,60,2025.0,8.1,DRV123,Cloudy,Completed
+T00199,R08,Shahdara - Ferozepur Road,BUS-1048,Standard,2026-04-22,Weekday,08:41,09:47,0.0,57.0,60,2615.0,13.2,DRV128,Clear,Completed
+T00471,R02,Model Town - Railway Station,BUS-1077,Mini,2026-06-26,Weekday,10:52,11:44,0.0,15.0,30,575.0,21.0,DRV114,Rain,Completed
+T00536,R01,Askari Town - City Centre,BUS-1058,Standard,2026-03-03,Weekday,19:42,20:36,2.0,28.0,60,1260.0,9.2,DRV126,Clear,Completed
+T00267,R04,Township - Cantt Station,BUS-1050,Articulated,2026-05-16,Weekend,09:44,10:12,2.0,30.0,90,1350.0,15.9,DRV112,Cloudy,Completed
+T00493,R08,Shahdara - Ferozepur Road,BUS-1050,Articulated,2026-06-19,Weekday,09:25,09:54,2.0,51.0,90,2275.0,23.3,DRV120,Clear,Completed
+T00131,R09,Green Town - Mall Road,BUS-1008,Articulated,2026-04-16,Weekday,09:26,10:12,0.0,66.0,90,2950.0,13.7,DRV121,Clear,Completed
+T00339,R12,Samanabad - Badami Bagh,BUS-1058,Mini,2026-04-09,Weekday,11:37,12:21,0.0,19.0,30,665.0,8.9,DRV118,Clear,Completed
+T00541,R10,Iqbal Town - Shalimar Link,BUS-1037,Standard,2026-04-13,Weekday,05:29,06:27,1.0,20.0,60,950.0,16.0,DRV122,Clear,Completed
+T00490,R10,Iqbal Town - Shalimar Link,BUS-1017,Articulated,2026-05-17,Weekend,08:14,08:53,0.0,57.0,90,2565.0,18.0,DRV130,Cloudy,Completed
+T00194,R04,Township - Cantt Station,BUS-1027,Standard,2026-03-18,Weekday,13:38,14:30,4.0,40.0,60,1850.0,17.8,DRV134,Clear,Completed
+T00141,R04,Township - Cantt Station,BUS-1047,Mini,2026-06-22,Weekday,06:03,06:56,3.0,14.0,30,470.0,13.2,DRV105,Clear,Completed
+T00417,R05,Wapda Town - Data Darbar,BUS-1073,Mini,2026-05-11,Weekday,10:52,11:34,0.0,8.0,30,280.0,16.5,DRV125,Fog,Completed
+T00477,R03,Johar Town - Anarkali,BUS-1047,Electric,2026-05-18,Weekday,18:39,19:13,0.0,53.0,55,2435.0,0.0,DRV112,Rain,Completed
+T00153,R05,Wapda Town - Data Darbar,BUS-1055,Standard,2026-05-31,Weekend,17:22,18:17,2.0,32.0,60,1440.0,18.2,DRV139,,Completed
+T00569,R12,Samanabad - Badami Bagh,BUS-1020,Standard,2026-03-22,Weekend,19:02,19:43,8.0,5.0,60,225.0,19.1,DRV124,Clear,Completed
+T00011,R09,Green Town - Mall Road,BUS-1014,Standard,2026-05-10,Weekend,05:46,06:31,13.0,14.0,60,610.0,18.5,DRV121,Rain,Completed
+T00270,R01,Askari Town - City Centre,BUS-1054,Articulated,2026-03-02,Weekday,06:03,07:01,8.0,28.0,90,1240.0,17.0,DRV126,Clear,Completed
+T00097,R02,Model Town - Railway Station,BUS-1068,Standard,2026-03-29,Weekend,17:25,18:32,7.0,20.0,60,900.0,9.3,DRV116,Rain,Completed
+T00211,R12,Samanabad - Badami Bagh,BUS-1033,Articulated,2026-03-27,Weekday,09:20,10:16,,91.0,90,4145.0,19.5,DRV119,Clear,Completed
+T00294,R09,Green Town - Mall Road,BUS-1035,Mini,2026-04-14,Weekday,14:24,15:09,3.0,8.0,30,280.0,8.4,DRV101,Fog,Completed
+T00600,R12,Samanabad - Badami Bagh,BUS-1057,Standard,2026-05-01,Weekday,08:35,09:14,7.0,57.0,60,2565.0,8.3,DRV114,Fog,Completed
+T00533,R10,Iqbal Town - Shalimar Link,BUS-1071,Standard,2026-05-05,Weekday,08:18,08:47,1.0,170.0,60,1530.0,20.6,DRV100,Clear,Completed
+T00592,R05,Wapda Town - Data Darbar,BUS-1008,Standard,2026-05-27,Weekday,08:22,09:20,7.0,30.0,60,1400.0,18.3,DRV112,Clear,Completed
+T00333,R12,Samanabad - Badami Bagh,BUS-1053,Mini,2026-06-06,Weekend,20:57,21:45,2.0,8.0,30,280.0,11.1,DRV119,Fog,Completed
+T00076,R07,Gulberg - Thokar Niaz Baig,BUS-1014,Articulated,2026-04-06,Weekday,12:48,13:52,4.0,40.0,90,1800.0,19.4,DRV120,Cloudy,Completed
+T00078,R01,Askari Town - City Centre,BUS-1030,Standard,2026-05-10,Weekend,09:56,11:09,4.0,25.0,60,1175.0,9.7,DRV138,Clear,Completed
+T00264,R02,Model Town - Railway Station,BUS-1018,Standard,2026-03-12,Weekday,07:20,08:08,0.0,45.0,60,2025.0,9.9,DRV108,Cloudy,Completed
+T00150,R07,Gulberg - Thokar Niaz Baig,BUS-1034,Electric,2026-05-09,Weekend,06:41,07:25,7.0,20.0,55,900.0,0.0,DRV121,Clear,Completed
+T00515,R03,Johar Town - Anarkali,BUS-1063,Articulated,2026-04-19,Weekend,07:50,08:40,6.0,33.0,90,1485.0,22.9,DRV105,Clear,Completed
+T00597,R03,Johar Town - Anarkali,BUS-1069,Standard,2026-04-17,Weekday,15:02,16:09,0.0,26.0,60,1170.0,21.7,DRV128,Clear,Completed
+T00470,R08,Shahdara - Ferozepur Road,BUS-1048,Standard,2026-06-14,Weekend,17:52,18:30,7.0,26.0,60,1150.0,17.0,DRV136,Fog,Completed
+T00462,R09,Green Town - Mall Road,BUS-1024,Standard,2026-03-10,Weekday,07:13,08:17,6.0,38.0,60,1710.0,9.4,DRV124,Rain,Completed
+T00254,R11,Valencia Town - Fortress Stadium,BUS-1021,Standard,2026-05-18,Weekday,08:13,08:41,0.0,37.0,60,1645.0,12.9,DRV134,Clear,Completed
+T00370,R07,Gulberg - Thokar Niaz Baig,BUS-1028,Standard,2026-06-09,Weekday,09:35,10:14,11.0,54.0,60,2430.0,10.8,DRV128,,Completed
+T00322,R12,Samanabad - Badami Bagh,BUS-1067,Standard,2026-05-06,Weekday,18:32,19:11,4.0,31.0,60,1395.0,12.4,DRV108,Rain,Completed
+T00152,R09,Green Town - Mall Road,BUS-1037,Standard,2026-03-11,Weekday,07:38,08:20,6.0,50.0,60,2230.0,12.1,DRV120,Cloudy,Completed
+T00303,R04,Township - Cantt Station,BUS-1008,Standard,2026-04-10,Weekday,19:05,20:20,5.0,40.0,60,1800.0,14.3,DRV115,Clear,Completed
+T00191,R07,Gulberg - Thokar Niaz Baig,BUS-1030,Articulated,2026-03-12,Weekday,07:08,08:03,0.0,0.0,90,0.0,26.1,DRV124,Clear,Cancelled
+T00349,R06,DHA Phase 5 - Liberty Chowk,BUS-1034,Mini,2026-05-19,Weekday,17:23,18:13,4.0,16.0,30,560.0,9.6,DRV129,Clear,Completed
+T00244,R10,Iqbal Town - Shalimar Link,BUS-1023,Standard,2026-03-01,Weekend,08:48,09:58,0.0,,60,945.0,16.1,DRV134,Cloudy,Completed
+T00088,R07,Gulberg - Thokar Niaz Baig,BUS-1037,Electric,2026-06-06,Weekend,18:28,19:07,4.0,35.0,55,1575.0,0.0,DRV103,Cloudy,Completed
+T00577,R07,Gulberg - Thokar Niaz Baig,BUS-1049,Mini,2026-03-10,Weekday,14:56,15:48,0.0,6.0,30,210.0,11.0,DRV111,Clear,Completed
+T00419,R10,Iqbal Town - Shalimar Link,BUS-1061,Standard,2026-04-26,Weekend,15:49,16:44,15.0,7.0,60,365.0,17.5,DRV101,Heatwave,Completed
+T00289,R04,Township - Cantt Station,BUS-1008,Mini,2026-04-17,Weekday,20:05,21:11,4.0,15.0,30,505.0,11.6,DRV101,Cloudy,Completed
+T00167,R11,Valencia Town - Fortress Stadium,BUS-1040,Standard,2026-04-28,Weekday,07:28,08:22,3.0,38.0,60,1760.0,14.5,DRV109,Clear,Completed
+T00595,R08,Shahdara - Ferozepur Road,BUS-1068,Standard,2026-04-06,Weekday,07:22,08:13,8.0,36.0,60,1670.0,21.4,DRV110,Rain,Completed
+T00156,R03,Johar Town - Anarkali,BUS-1031,Articulated,2026-04-17,Weekday,17:36,18:10,1.0,82.0,90,3670.0,18.1,DRV117,Clear,Completed
+T00357,R07,Gulberg - Thokar Niaz Baig,BUS-1026,Standard,2026-05-11,Weekday,18:50,19:53,0.0,48.0,60,2140.0,16.9,DRV135,Clear,Completed
+T00382,R02,Model Town - Railway Station,BUS-1011,Mini,2026-05-14,Weekday,18:22,19:34,15.0,22.0,30,770.0,12.1,DRV138,Clear,Completed
+T00280,R05,Wapda Town - Data Darbar,BUS-1031,Articulated,2026-04-08,Weekday,09:23,10:29,4.0,305.0,90,2795.0,27.0,DRV134,Cloudy,Completed
+T00127,R08,Shahdara - Ferozepur Road,BUS-1004,Standard,2026-04-26,Weekend,18:37,19:18,13.0,40.0,60,1800.0,15.1,DRV128,Cloudy,Completed
+T00023,R03,Johar Town - Anarkali,BUS-1020,Standard,2026-03-28,Weekend,16:34,17:07,5.0,25.0,60,1125.0,8.7,DRV133,HEATWAVE  ,Completed
+T00283,R12,Samanabad - Badami Bagh,BUS-1016,Mini,2026-04-28,Weekday,07:06,08:14,11.0,20.0,30,750.0,9.0,DRV127,Heatwave,Completed
+T00472,R01,Askari Town - City Centre,BUS-1019,Articulated,2026-05-20,Weekday,09:02,09:53,6.0,66.0,90,2950.0,20.9,DRV114,Clear,Completed
+T00368,R05,Wapda Town - Data Darbar,BUS-1078,Articulated,2026-03-19,Weekday,17:18,18:07,11.0,73.0,90,3265.0,13.5,DRV106,Rain,Completed
+T00026,R05,Wapda Town - Data Darbar,BUS-1009,Standard,2026-05-25,Weekday,13:59,14:32,4.0,20.0,60,900.0,14.4,DRV106,Cloudy,Completed
+T00197,R09,Green Town - Mall Road,BUS-1002,Standard,2026-03-08,Weekend,14:29,15:30,0.0,33.0,60,1485.0,15.8,DRV119,Clear,Completed
+T00065,R05,Wapda Town - Data Darbar,BUS-1006,Electric,2026-06-15,Weekday,08:11,08:58,3.0,37.0,55,1665.0,0.0,DRV102,Clear,Completed
+T00016,R07,Gulberg - Thokar Niaz Baig,BUS-1070,Electric,2026-05-23,Weekend,19:28,20:00,0.0,30.0,55,1350.0,0.0,DRV137,Clear,Completed
+T00467,R12,Samanabad - Badami Bagh,BUS-1002,Standard,2026-04-06,Weekday,15:56,16:40,0.0,4.0,60,180.0,12.2,DRV120,Cloudy,Completed
+T00298,R01,Askari Town - City Centre,BUS-1041,Standard,2026-03-29,Weekend,14:21,15:33,8.0,12.0,60,540.0,19.3,DRV111,Clear,Completed
+T00337,R04,Township - Cantt Station,BUS-1054,Mini,2026-03-22,Weekend,08:50,09:21,1.0,14.0,30,490.0,16.6,DRV125,Cloudy,Completed
+T00027,R09,Green Town - Mall Road,BUS-1038,Standard,2026-04-03,Weekday,10:04,10:44,0.0,29.0,60,1305.0,12.0,DRV134,Clear,Completed
+T00589,R06,DHA Phase 5 - Liberty Chowk,BUS-1060,Mini,2026-05-04,Weekday,09:04,09:52,0.0,22.0,30,770.0,14.3,DRV107,Cloudy,Completed
+T00044,R04,Township - Cantt Station,BUS-1059,Standard,2026-05-28,Weekday,17:49,18:27,7.0,47.0,60,2165.0,11.1,DRV133,Clear,Completed
+T00498,R02,Model Town - Railway Station,BUS-1010,Standard,2026-05-28,Weekday,17:10,18:20,0.0,42.0,60,1890.0,9.3,DRV123,Cloudy,Completed
+T00516,R04,Township - Cantt Station,BUS-1056,Standard,2026-06-15,Weekday,08:19,08:57,2.0,29.0,60,1305.0,19.0,DRV105,Heatwave,Completed
+T00607,R05,Wapda Town - Data Darbar,BUS-1015,Standard,2026-06-03,Weekday,06:00,06:34,0.0,32.0,60,1440.0,12.2,DRV130,Clear,Completed
+T00562,R08,Shahdara - Ferozepur Road,BUS-1049,Standard,2026-05-20,Weekday,08:02,08:45,6.0,34.0,60,1530.0,18.1,DRV131,Clear,Completed
+T00455,R01,Askari Town - City Centre,BUS-1035,Standard,2026-04-26,Weekend,15:31,16:14,6.0,36.0,60,1600.0,10.6,DRV129,Cloudy,Completed
+T00388,R03,Johar Town - Anarkali,BUS-1074,Articulated,2026-03-31,Weekday,16:57,17:40,6.0,46.0,90,2070.0,19.8,DRV119,Clear,Completed
+T00072,R03,Johar Town - Anarkali,BUS-1051,Standard,2026-03-22,Weekend,16:52,17:53,0.0,33.0,60,1485.0,14.1,DRV119,Rain,Completed
+T00543,R01,Askari Town - City Centre,BUS-1032,Articulated,2026-04-07,Weekday,16:18,17:21,7.0,73.0,90,3285.0,14.8,DRV117,Rain,Completed
+T00457,R12,Samanabad - Badami Bagh,BUS-1049,Standard,2026-03-03,Weekday,10:39,11:23,4.0,38.0,60,1710.0,18.1,DRV134,Cloudy,Completed
+T00432,R05,Wapda Town - Data Darbar,BUS-1025,Standard,2026-05-11,Weekday,18:22,18:58,10.0,61.0,60,2795.0,9.7,DRV138,Cloudy,Completed
+T00265,R02,Model Town - Railway Station,BUS-1027,Articulated,2026-03-02,Weekday,08:22,09:04,4.0,55.0,90,2475.0,25.9,DRV128,Cloudy,Completed
+T00210,R08,Shahdara - Ferozepur Road,BUS-1031,Standard,2026-06-25,Weekday,21:00,21:46,8.0,24.0,60,1080.0,21.5,DRV130,Clear,Completed
+T00317,R01,Askari Town - City Centre,BUS-1013,Mini,2026-05-19,Weekday,17:07,18:00,2.0,20.0,30,700.0,10.1,DRV106,Cloudy,Completed
+T00514,R04,Township - Cantt Station,BUS-1068,Articulated,2026-04-12,Weekend,19:22,19:57,6.0,26.0,90,1170.0,16.9,DRV124,RAIN  ,Completed
+T00314,R07,Gulberg - Thokar Niaz Baig,BUS-1022,Electric,2026-05-31,Weekend,15:33,16:34,0.0,14.0,55,610.0,0.0,DRV128,Clear,Completed
+T00535,R07,Gulberg - Thokar Niaz Baig,BUS-1017,Articulated,2026-05-24,Weekend,08:35,09:24,0.0,51.0,90,2295.0,24.8,DRV108,Clear,Completed
+T00320,R12,Samanabad - Badami Bagh,BUS-1029,Standard,2026-04-04,Weekend,06:52,07:36,0.0,5.0,60,225.0,11.9,DRV106,Fog,Completed
+T00008,R05,Wapda Town - Data Darbar,BUS-1018,Standard,2026-06-25,Weekday,18:20,18:58,0.0,39.0,60,1805.0,13.5,DRV129,Fog,Completed
+T00394,R11,Valencia Town - Fortress Stadium,BUS-1018,Standard,2026-06-12,Weekday,17:48,18:54,9.0,49.0,60,2255.0,10.2,DRV136,Heatwave,Completed
+T00142,R04,Township - Cantt Station,BUS-1017,Standard,2026-06-28,Weekend,17:21,18:05,10.0,20.0,60,900.0,8.5,DRV130,Clear,Completed
+T00087,R11,Valencia Town - Fortress Stadium,BUS-1011,Mini,2026-06-06,Weekend,15:39,16:10,2.0,9.0,30,315.0,16.8,DRV114,Clear,Completed
+T00479,R12,Samanabad - Badami Bagh,BUS-1070,Mini,2026-04-09,Weekday,06:13,07:16,4.0,14.0,30,490.0,10.9,DRV116,Clear,Completed
+T00504,R10,Iqbal Town - Shalimar Link,BUS-1073,Standard,2026-06-26,Weekday,07:11,07:53,7.0,50.0,60,2250.0,16.6,DRV138,Clear,Completed
+T00216,R02,Model Town - Railway Station,BUS-1064,Electric,2026-05-25,Weekday,05:08,06:13,0.0,5.0,55,225.0,0.0,DRV113,Clear,Completed
+T00581,R12,Samanabad - Badami Bagh,BUS-1053,Standard,2026-06-20,Weekend,10:37,11:16,0.0,37.0,60,1645.0,21.2,DRV100,Clear,Completed
+T00563,R02,Model Town - Railway Station,BUS-1051,Mini,2026-05-22,Weekday,15:53,16:57,11.0,6.0,30,210.0,8.5,DRV102,Clear,Completed
+T00399,R02,Model Town - Railway Station,BUS-1014,Articulated,2026-04-05,Weekend,08:23,09:28,2.0,56.0,90,2520.0,22.3,DRV121,Clear,Completed
+T00491,R09,Green Town - Mall Road,BUS-1004,Mini,2026-04-30,Weekday,11:54,12:49,6.0,,30,505.0,14.6,DRV114,Cloudy,Completed
+T00253,R06,DHA Phase 5 - Liberty Chowk,BUS-1078,Mini,2026-03-12,Weekday,22:49,23:29,,9.0,30,315.0,19.3,DRV122,Clear,Completed
+T00469,R05,Wapda Town - Data Darbar,BUS-1041,Standard,2026-05-14,Weekday,09:19,09:49,0.0,51.0,60,2275.0,13.6,DRV104,Clear,Completed
+T00358,R11,Valencia Town - Fortress Stadium,BUS-1046,Articulated,2026-04-13,Weekday,07:14,08:10,2.0,82.0,90,3690.0,20.8,DRV130,Clear,Completed
+T00255,R06,DHA Phase 5 - Liberty Chowk,BUS-1007,Electric,2026-04-07,Weekday,09:54,10:54,3.0,34.0,55,1530.0,0.0,DRV126,Clear,Completed
+T00277,R04,Township - Cantt Station,BUS-1028,Standard,2026-04-16,Weekday,08:59,09:34,8.0,47.0,60,2095.0,19.2,DRV126,Clear,Completed
+T00179,R12,Samanabad - Badami Bagh,BUS-1007,Standard,2026-03-03,Weekday,12:26,13:37,2.0,21.0,60,945.0,13.7,DRV130,Clear,Completed
+T00282,R02,Model Town - Railway Station,BUS-1052,Standard,2026-03-31,Weekday,21:09,22:26,7.0,21.0,60,945.0,9.3,DRV133,Clear,Completed
+T00391,R05,Wapda Town - Data Darbar,BUS-1003,Mini,2026-03-18,Weekday,08:46,09:57,6.0,16.0,30,560.0,18.2,DRV132,Fog,Completed
+T00509,R12,Samanabad - Badami Bagh,BUS-1005,Standard,2026-03-25,Weekday,06:40,07:12,0.0,19.0,60,855.0,19.2,DRV126,Clear,Completed
+T00584,R08,Shahdara - Ferozepur Road,BUS-1051,Articulated,2026-03-21,Weekend,18:47,19:58,9.0,54.0,90,2430.0,26.7,DRV108,Cloudy,Completed
+T00130,R02,Model Town - Railway Station,BUS-1067,Mini,2026-06-16,Weekday,17:32,18:43,5.0,25.0,30,875.0,8.5,DRV128,Clear,Completed
+T00145,R09,Green Town - Mall Road,BUS-1023,Standard,2026-05-05,Weekday,17:18,18:14,4.0,39.0,60,1755.0,16.6,DRV126,Cloudy,Completed
+T00073,R05,Wapda Town - Data Darbar,BUS-1073,Articulated,2026-05-03,Weekend,16:56,17:52,4.0,57.0,90,2565.0,21.5,DRV114,Clear,Completed
+T00236,R03,Johar Town - Anarkali,BUS-1051,Articulated,2026-03-31,Weekday,08:27,09:17,1.0,,90,1620.0,19.3,DRV137,Clear,Completed
+T00038,R01,Askari Town - City Centre,BUS-1079,Mini,2026-03-01,Weekend,18:43,19:50,0.0,19.0,30,665.0,13.1,DRV121,Clear,Completed

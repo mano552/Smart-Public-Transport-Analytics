@@ -1,0 +1,13 @@
+KPI,Value
+Total Trips,623
+Total Passengers,20651
+Total Revenue (PKR),908665
+Average Daily Passengers,172.1
+Average Delay (min),4.29
+Average Occupancy Rate,55.4
+Trip Completion Rate (%),98.88
+On-Time Rate (%),100.0
+Cancelled Trips,7
+Most Profitable Route,"Wapda Town - Data Darbar (94,395 PKR)"
+Least Performing Route,"Model Town - Railway Station (44,695 PKR)"
+Peak Travel Hour,8:00

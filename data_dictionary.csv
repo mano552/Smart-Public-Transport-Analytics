@@ -1,0 +1,21 @@
+Field Name,Data Type,Description,Example Value
+Trip_ID,Text (String),Unique identifier assigned to each bus trip record,T00001
+Route_ID,Text (String),Unique code identifying the bus route,R01
+Route_Name,Text (String),Descriptive name of the route (origin - destination),Wapda Town - Data Darbar
+Bus_Number,Text (String),Unique identifier/registration tag of the bus vehicle,BUS-1032
+Bus_Type,Categorical,Type/class of vehicle operating the trip,Standard / Articulated / Mini / Electric
+Date,Date (YYYY-MM-DD),Calendar date on which the trip occurred,2026-04-12
+Day_Type,Categorical,Whether the trip date falls on a weekday or weekend,Weekday / Weekend
+Departure_Time,Text (HH:MM 24h),Scheduled/actual departure time of the trip,08:15
+Arrival_Time,Text (HH:MM 24h),Actual arrival time of the trip at destination,09:02
+Delay_Minutes,Numeric (Float),Minutes of delay relative to the base trip duration,6.5
+Passenger_Count,Numeric (Integer),Number of passengers carried on the trip,42
+Bus_Capacity,Numeric (Integer),Maximum passenger capacity of the assigned bus,60
+Ticket_Revenue_PKR,Numeric (Integer),Total ticket revenue collected on the trip (Pakistani Rupees),1890
+Fuel_Consumption_Litres,Numeric (Float),Fuel consumed during the trip in litres (0 for electric buses),14.2
+Driver_ID,Text (String),Unique identifier of the driver operating the trip,DRV104
+Weather_Condition,Categorical,Prevailing weather during the trip,Clear / Cloudy / Rain / Fog / Heatwave
+Trip_Status,Categorical,Final status of the trip,Completed / Delayed / Cancelled
+Departure_Hour,Numeric (Integer) [Derived],Hour of day extracted from Departure_Time; used for peak-hour analysis,8
+Occupancy_Rate,Numeric (Float) [Derived],Passenger_Count divided by Bus_Capacity; expressed as a ratio,0.70
+Month,Text (YYYY-MM) [Derived],Calendar month extracted from Date; used for monthly aggregation,2026-04
